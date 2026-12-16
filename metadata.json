@@ -1,0 +1,6 @@
+{
+  "name": "Snake Intelligence",
+  "description": "India-focused educational and snake-sighting support prototype covering cautious snake determination, regional names, nearby medical help, wildlife health, safety protocols, and immediate SOS.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

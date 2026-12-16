@@ -1,0 +1,2038 @@
+{
+  "datasetMetadata": {
+    "datasetName": "Snakes of India — Field Guide Part 2 Segment 2 (PDF Pages 121–140) Research Dataset",
+    "segmentId": "PART2_PDF_121-140",
+    "sourceBook": {
+      "title": "Snakes of India: The Field Guide",
+      "authors": [
+        "Romulus Whitaker",
+        "Ashok Captain"
+      ],
+      "publisher": "Draco Books",
+      "editionNote": "First published 2004 (copyright 2007 reprint)",
+      "isbn": "81 901873 0 9"
+    },
+    "partCovered": "Part 2, Segment 2 of 5 (Original PDF pages 121–140; printed book pages 103–122)",
+    "sourceAttachment": {
+      "fileName": "Part2_121-140_c8b79cc4.pdf",
+      "filePageCount": 20,
+      "originalPdfPageRange": "121-140",
+      "printedPageRange": "103-122",
+      "status": "PROCESSED_COMPLETE"
+    },
+    "pageMappingRule": "originalPdfPage = printedPage + 18 (verified on all 20 pages: printed pp. 103–122 = original PDF pp. 121–140)",
+    "verificationStatus": "SOURCE_EXTRACTED",
+    "reviewStatus": {
+      "taxonomyReview": "PENDING",
+      "expertReview": "PENDING"
+    },
+    "safetyPolicy": "SOURCE_EXTRACTED book note only. Never judge whether a snake is safe or non-venomous from appearance alone; maintain a safe distance and consult a qualified local herpetologist or medical authority.",
+    "checklistPolicy": "Original Part 1 checklist (printed pp. 17–32 / PDF pp. 35–50) is NOT repeated in this file. Family, checklist number, author citation, and Smith (1943) names are cross-referenced with explicit printed and PDF page citations.",
+    "recordCounts": {
+      "detailedSpeciesRecords": 10,
+      "embeddedSubspeciesNotes": 2,
+      "crossSegmentContinuationsIncoming": 1,
+      "outgoingBoundaryPlatePendingNextSegment": 1
+    },
+    "overlapAndContinuationAudit": {
+      "comparedAgainstFiles": [
+        "Field_Guide_Part1.json",
+        "Field_Guide_Part2_101-120.json"
+      ],
+      "part1SpeciesCount": 17,
+      "part2Segment1SpeciesCount": 7,
+      "duplicateSpeciesAccountsAgainstPart1": 0,
+      "duplicateSpeciesAccountsAgainstPart2_101_120": 0,
+      "crossSegmentContinuations": [
+        {
+          "previousSegmentFile": "Field_Guide_Part2_101-120.json",
+          "existingRecordId": "FG-P2-SP-007",
+          "commonName": "Khasi Hills Trinket Snake",
+          "scientificName": "Elaphe frenata",
+          "previousSegmentTextPrintedPage": 100,
+          "previousSegmentTextPdfPage": 118,
+          "thisSegmentPlatePrintedPage": 103,
+          "thisSegmentPlatePdfPage": 121,
+          "filePageNumber": 1,
+          "plateCaption": "ADULT - Near Gandhigram village, Changlang district, Arunachal Pradesh, India",
+          "photoCredit": "AC",
+          "printedPlateHeader": "Khasi Hills Trinket Snake | Elaphe frenata | NON VENOMOUS, RARE | Adults 800-1000mm (32-39in); maximum 1500mm (59in)",
+          "handlingNote": "Continuation photo plate for FG-P2-SP-007 (whose text account and first two plates appear on printed pp. 100–102 / PDF pp. 118–120 in Field_Guide_Part2_101-120.json). Not duplicated as a new species record."
+        }
+      ],
+      "outgoingBoundaryNotes": [
+        {
+          "recordId": "FG-P2-SP-017",
+          "commonName": "Mandarin Trinket Snake",
+          "scientificName": "Euprepiophis mandarinus",
+          "textPrintedPage": 122,
+          "textPdfPage": 140,
+          "expectedPlateStartPrintedPage": 123,
+          "expectedPlateStartPdfPage": 141,
+          "nextSegmentFile": "Part2_141-160.pdf",
+          "note": "Complete text account appears on the final page of Part2_121-140.pdf (printed p. 122 / PDF p. 140). Photo plate(s) continue into Part2_141-160.pdf."
+        }
+      ],
+      "auditNote": "All 20/20 pages of Part2_121-140_c8b79cc4.pdf were visually verified page by page. Zero duplicate species accounts exist against Part 1 or Part2_101-120.json. Printed p. 103 / PDF p. 121 is the continuation photo plate for FG-P2-SP-007 (Khasi Hills Trinket Snake) and was not repeated. Two standalone subspecies accounts (Coelognathus helena helena on p. 110 and Coelognathus helena monticollaris on p. 112) follow the Part 1 standalone-account precedent; two additional separately identified subspecies references (Orthriophis taeniurus yunnanensis on plate p. 115 / PDF p. 133 and Elaphe porphyracea porphyracea on text p. 120 / PDF p. 138) are stored separately in embeddedSubspeciesNotes."
+    },
+    "pageByPageCoverage": [
+      { "filePage": 1, "originalPdfPage": 121, "printedPage": 103, "contentType": "PHOTO_PLATE_SEGMENT1_CONTINUATION", "species": "Khasi Hills Trinket Snake (Elaphe frenata)", "recordRef": "FG-P2-SP-007" },
+      { "filePage": 2, "originalPdfPage": 122, "printedPage": 104, "contentType": "SPECIES_ACCOUNT_TEXT", "species": "Red-tailed Trinket Snake (Gonyosoma oxycephalum)", "recordRef": "FG-P2-SP-008" },
+      { "filePage": 3, "originalPdfPage": 123, "printedPage": 105, "contentType": "PHOTO_PLATE", "species": "Red-tailed Trinket Snake (Gonyosoma oxycephalum)", "recordRef": "FG-P2-SP-008" },
+      { "filePage": 4, "originalPdfPage": 124, "printedPage": 106, "contentType": "SPECIES_ACCOUNT_TEXT", "species": "Copper-headed Trinket Snake (Coelognathus radiatus)", "recordRef": "FG-P2-SP-009" },
+      { "filePage": 5, "originalPdfPage": 125, "printedPage": 107, "contentType": "PHOTO_PLATE", "species": "Copper-headed Trinket Snake (Coelognathus radiatus)", "recordRef": "FG-P2-SP-009" },
+      { "filePage": 6, "originalPdfPage": 126, "printedPage": 108, "contentType": "SPECIES_ACCOUNT_TEXT", "species": "Black-tailed Trinket Snake (Coelognathus flavolineatus)", "recordRef": "FG-P2-SP-010" },
+      { "filePage": 7, "originalPdfPage": 127, "printedPage": 109, "contentType": "PHOTO_PLATE", "species": "Black-tailed Trinket Snake (Coelognathus flavolineatus)", "recordRef": "FG-P2-SP-010" },
+      { "filePage": 8, "originalPdfPage": 128, "printedPage": 110, "contentType": "SPECIES_ACCOUNT_TEXT", "species": "Common Trinket Snake (Coelognathus helena helena)", "recordRef": "FG-P2-SP-011" },
+      { "filePage": 9, "originalPdfPage": 129, "printedPage": 111, "contentType": "PHOTO_PLATE", "species": "Common Trinket Snake (Coelognathus helena helena)", "recordRef": "FG-P2-SP-011" },
+      { "filePage": 10, "originalPdfPage": 130, "printedPage": 112, "contentType": "SPECIES_ACCOUNT_TEXT", "species": "Montane Trinket Snake (Coelognathus helena monticollaris)", "recordRef": "FG-P2-SP-012" },
+      { "filePage": 11, "originalPdfPage": 131, "printedPage": 113, "contentType": "PHOTO_PLATE", "species": "Montane Trinket Snake (Coelognathus helena monticollaris)", "recordRef": "FG-P2-SP-012" },
+      { "filePage": 12, "originalPdfPage": 132, "printedPage": 114, "contentType": "SPECIES_ACCOUNT_TEXT", "species": "Striped Trinket Snake (Orthriophis taeniurus)", "recordRef": "FG-P2-SP-013" },
+      { "filePage": 13, "originalPdfPage": 133, "printedPage": 115, "contentType": "PHOTO_PLATE_WITH_SUBSPECIES_LABEL", "species": "Striped Trinket Snake (Orthriophis taeniurus yunnanensis)", "recordRef": "FG-P2-SP-013 / FG-P2-SUBSP-001" },
+      { "filePage": 14, "originalPdfPage": 134, "printedPage": 116, "contentType": "SPECIES_ACCOUNT_TEXT", "species": "Himalayan Trinket Snake (Orthriophis hodgsonii)", "recordRef": "FG-P2-SP-014" },
+      { "filePage": 15, "originalPdfPage": 135, "printedPage": 117, "contentType": "PHOTO_PLATE", "species": "Himalayan Trinket Snake (Orthriophis hodgsonii)", "recordRef": "FG-P2-SP-014" },
+      { "filePage": 16, "originalPdfPage": 136, "printedPage": 118, "contentType": "SPECIES_ACCOUNT_TEXT", "species": "Eastern Trinket Snake (Orthriophis cantoris)", "recordRef": "FG-P2-SP-015" },
+      { "filePage": 17, "originalPdfPage": 137, "printedPage": 119, "contentType": "PHOTO_PLATE", "species": "Eastern Trinket Snake (Orthriophis cantoris)", "recordRef": "FG-P2-SP-015" },
+      { "filePage": 18, "originalPdfPage": 138, "printedPage": 120, "contentType": "SPECIES_ACCOUNT_TEXT_WITH_SUBSPECIES_NOTE", "species": "Banded Trinket Snake (Elaphe porphyracea* / Elaphe porphyracea porphyracea)", "recordRef": "FG-P2-SP-016 / FG-P2-SUBSP-002" },
+      { "filePage": 19, "originalPdfPage": 139, "printedPage": 121, "contentType": "PHOTO_PLATE", "species": "Banded Trinket Snake (Elaphe porphyracea)", "recordRef": "FG-P2-SP-016" },
+      { "filePage": 20, "originalPdfPage": 140, "printedPage": 122, "contentType": "SPECIES_ACCOUNT_TEXT", "species": "Mandarin Trinket Snake (Euprepiophis mandarinus)", "recordRef": "FG-P2-SP-017" }
+    ]
+  },
+  "speciesRecords": [
+    {
+      "recordId": "FG-P2-SP-008",
+      "checklistNumber": 66,
+      "checklistReference": {
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 21,
+        "pdfPage": 39,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "accountReference": {
+        "bookTitle": "Snakes of India: The Field Guide",
+        "sourceAttachment": "Part2_121-140_c8b79cc4.pdf",
+        "printedPage": 104,
+        "pdfPage": 122,
+        "platePrintedPages": [
+          105
+        ],
+        "platePdfPages": [
+          123
+        ],
+        "plateCaptions": [
+          {
+            "printedPage": 105,
+            "pdfPage": 123,
+            "caption": "ADULTS - Main picture: Andaman Islands, India • Inset: Captive specimen, UK. Threat/alarm display",
+            "credit": "Main picture: RW • Inset: MARK O'SHEA"
+          }
+        ],
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "verificationStatus": "SOURCE_EXTRACTED",
+      "reviewStatus": {
+        "taxonomyReview": "PENDING",
+        "expertReview": "PENDING"
+      },
+      "safetyDisclaimer": "SOURCE_EXTRACTED book note only. Never judge whether a snake is safe or non-venomous from appearance alone; maintain a safe distance and consult a qualified local herpetologist or medical authority.",
+      "commonName": {
+        "value": "Red-tailed Trinket Snake",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 104,
+        "pdfPage": 122,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "scientificName": {
+        "value": "Gonyosoma oxycephalum",
+        "checklistNameWithAuthority": "Gonyosoma oxycephalum (Boie, 1827)",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 104,
+        "pdfPage": 122,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "smith1943Name": {
+        "value": "Elaphe oxycephala",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 21,
+        "pdfPage": 39,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "family": {
+        "value": "Colubridae",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 21,
+        "pdfPage": 39,
+        "note": "Family name taken from the book's checklist (p. 21 / PDF p. 39); not printed in the p. 104 account header.",
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "bookVenomAndRarityTag": {
+        "value": "NON VENOMOUS, UNCOMMON",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 104,
+        "pdfPage": 122,
+        "verificationStatus": "SOURCE_EXTRACTED",
+        "reviewNote": "Printed header tag from book; must never be used to declare a live sighting safe from appearance alone."
+      },
+      "appearanceAndColour": {
+        "value": "Body distinctly higher than wide. Large eye has round pupil. Green back, pale greenish-yellow underside; tail reddish-brown; the two colors meet abruptly at vent. Skin between upper body scales has small light and dark areas which outline the scales. Black stripe along side of head immediately above upper lip scales. Tongue bluish-black.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 104,
+        "pdfPage": 122,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "bodyPatterns": {
+        "value": "Green back and reddish-brown tail meeting abruptly at vent; skin between upper body scales has small light and dark areas outlining the scales; black stripe along side of head immediately above upper lip scales; pale greenish-yellow underside.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 104,
+        "pdfPage": 122,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "length": {
+        "hatchlingOrBirth": {
+          "printedLabel": "At hatching",
+          "value": "400-550mm (16-22in)",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 104,
+          "pdfPage": 122,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        },
+        "adult": {
+          "printedLabel": "Adults",
+          "value": "1750mm (69in)",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 104,
+          "pdfPage": 122,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        },
+        "maximum": {
+          "printedLabel": "Maximum",
+          "value": "2400mm (95in)",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 104,
+          "pdfPage": 122,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        }
+      },
+      "scalation": {
+        "value": "(after Schulz) Scales in 23 (rarely 25) : 23 or 25 (rarely 27) : 15 rows, smooth, or very weakly keeled in adults. Ventrals 230-263, with strong lateral keel; anal 2; subcaudals 120-157, paired. Supralabials 9-11 rarely 8 (5th and 6th or 6th and 7th, rarely 6th to 8th or 5th to 7th touching eye); preocular 1; postoculars 2; temporals 2+3, 2+4, rarely 1+4.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 104,
+        "pdfPage": 122,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "habitat": {
+        "value": "Arboreal; found in bushes near brackish-water creeks; also found in hollows in tall trees.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 104,
+        "pdfPage": 122,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "geographicalDistribution": {
+        "value": "India: only in the Andaman Islands. Also throughout Southeast Asia.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 104,
+        "pdfPage": 122,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "activityAndBehaviour": {
+        "value": "Arboreal, even mates on trees. Very agile, able to catch flying birds. If threatened, opens mouth, inflates forebody and forms a \"ready to strike\" S shape. Reproduces throughout the year. Lays 6-12 eggs.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 104,
+        "pdfPage": 122,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "food": {
+        "value": "Birds (able to catch flying birds), bats, and small arboreal mammals.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 104,
+        "pdfPage": 122,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "distinguishingCharacteristics": {
+        "value": "Body distinctly higher than wide; large eye with round pupil; green back abruptly meeting reddish-brown tail at vent; bluish-black tongue; black stripe along side of head immediately above upper lip scales; 23 (rarely 25) : 23 or 25 (rarely 27) : 15 smooth or very weakly keeled adult scale rows; ventrals 230-263 with strong lateral keel; anal 2 (divided); 120-157 paired subcaudals; 9-11 (rarely 8) supralabials.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 104,
+        "pdfPage": 122,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "lookAlikesMentionedInBook": {
+        "value": "None in range.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 104,
+        "pdfPage": 122,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "generalResemblanceOrConfusion": {
+        "value": "NOT DOCUMENTED",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 104,
+        "pdfPage": 122,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "independentSourceNotes": [
+        {
+          "citedSource": "Schulz (Klaus-Dieter Schulz)",
+          "note": "Scalation heading explicitly attributed as 'Scalation (after Schulz)'.",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 104,
+          "pdfPage": 122,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        }
+      ],
+      "uncertaintyFlags": [],
+      "missingFieldsNotDocumented": [
+        "generalResemblanceOrConfusion"
+      ]
+    },
+    {
+      "recordId": "FG-P2-SP-009",
+      "checklistNumber": 67,
+      "checklistReference": {
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 21,
+        "pdfPage": 39,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "accountReference": {
+        "bookTitle": "Snakes of India: The Field Guide",
+        "sourceAttachment": "Part2_121-140_c8b79cc4.pdf",
+        "printedPage": 106,
+        "pdfPage": 124,
+        "platePrintedPages": [
+          107
+        ],
+        "platePdfPages": [
+          125
+        ],
+        "plateCaptions": [
+          {
+            "printedPage": 107,
+            "pdfPage": 125,
+            "caption": "ADULT - Surat Thani province, Thailand",
+            "credit": "ANDREAS GUMPRECHT"
+          }
+        ],
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "verificationStatus": "SOURCE_EXTRACTED",
+      "reviewStatus": {
+        "taxonomyReview": "PENDING",
+        "expertReview": "PENDING"
+      },
+      "safetyDisclaimer": "SOURCE_EXTRACTED book note only. Never judge whether a snake is safe or non-venomous from appearance alone; maintain a safe distance and consult a qualified local herpetologist or medical authority.",
+      "commonName": {
+        "value": "Copper-headed Trinket Snake",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 106,
+        "pdfPage": 124,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "scientificName": {
+        "value": "Coelognathus radiatus",
+        "checklistNameWithAuthority": "Coelognathus radiatus (Boie, 1827)",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 106,
+        "pdfPage": 124,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "smith1943Name": {
+        "value": "Elaphe radiata",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 21,
+        "pdfPage": 39,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "family": {
+        "value": "Colubridae",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 21,
+        "pdfPage": 39,
+        "note": "Family name taken from the book's checklist (p. 21 / PDF p. 39); not printed in the p. 106 account header.",
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "bookVenomAndRarityTag": {
+        "value": "NON VENOMOUS, COMMON",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 106,
+        "pdfPage": 124,
+        "verificationStatus": "SOURCE_EXTRACTED",
+        "reviewNote": "Printed header tag from book; must never be used to declare a live sighting safe from appearance alone."
+      },
+      "appearanceAndColour": {
+        "value": "Grayish-brown, fawn, or yellowish-brown back. Head copper brown. Underside uniform yellow or gray.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 106,
+        "pdfPage": 124,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "bodyPatterns": {
+        "value": "Four black stripes on the forebody (sometimes also midbody), with broad upper stripes and outer pair usually broken into elongated spots; copper brown head with black line across nape and three black streaks from below and behind eye (uppermost streak joins black line on nape); underside uniform yellow or gray.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 106,
+        "pdfPage": 124,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "length": {
+        "hatchlingOrBirth": {
+          "printedLabel": "At hatching",
+          "value": "250-300mm (10-12in)",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 106,
+          "pdfPage": 124,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        },
+        "adult": {
+          "printedLabel": "Adults",
+          "value": "1500-1800mm (59-71in)",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 106,
+          "pdfPage": 124,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        },
+        "maximum": {
+          "printedLabel": "Maximum",
+          "value": "2300mm (91in)",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 106,
+          "pdfPage": 124,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        }
+      },
+      "scalation": {
+        "value": "Scales in 21 or 19 : 19 : 17 rows, weakly keeled on back in adults. Ventrals 207-250 with strong lateral keel; anal entire; subcaudals 80-108, paired. Supralabials 9 rarely 8 (4th to 6th or 3rd to 5th touching eye); preocular 1; postoculars 2; temporals usually 2+2.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 106,
+        "pdfPage": 124,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "habitat": {
+        "value": "Open areas close to forests (found up to 1480m / 4855ft).",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 106,
+        "pdfPage": 124,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "geographicalDistribution": {
+        "value": "India: Uttaranchal (Dehra Dun) to Arunachal Pradesh (Miao) along the Himalayas, parts of Madhya Pradesh (Balaghat), Chattisgarh (Bastar), Orissa (Cuttack), West Bengal and Sikkim. Also Bangladesh, Nepal and throughout most of Southeast Asia. Found up to 1480m (4855ft).",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 106,
+        "pdfPage": 124,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "activityAndBehaviour": {
+        "value": "Diurnal. Though terrestrial, climbs and swims well. Breeds throughout the year in warmer parts of range; lays 5-15 eggs. If cornered, inflates forebody vertically, forms a series of S shaped curves and lifts off ground in defense. Also may open mouth, hiss, and strike.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 106,
+        "pdfPage": 124,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "food": {
+        "value": "Small mammals, lizards, birds and occasionally frogs.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 106,
+        "pdfPage": 124,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "distinguishingCharacteristics": {
+        "value": "Copper brown head with black line across nape and three black streaks from below and behind eye (uppermost streak joins black line on nape); four black stripes on forebody (broad upper pair, outer pair usually broken into elongated spots); 21 or 19 : 19 : 17 scale rows (weakly keeled on back in adults); ventrals 207-250 with strong lateral keel; anal entire; 80-108 paired subcaudals; supralabials 9 rarely 8 (4th to 6th or 3rd to 5th touching eye); temporals usually 2+2.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 106,
+        "pdfPage": 124,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "lookAlikesMentionedInBook": {
+        "value": "Other trinket snakes.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 106,
+        "pdfPage": 124,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "generalResemblanceOrConfusion": {
+        "value": "NOT DOCUMENTED",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 106,
+        "pdfPage": 124,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "independentSourceNotes": [],
+      "uncertaintyFlags": [],
+      "missingFieldsNotDocumented": [
+        "generalResemblanceOrConfusion"
+      ]
+    },
+    {
+      "recordId": "FG-P2-SP-010",
+      "checklistNumber": 68,
+      "checklistReference": {
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 21,
+        "pdfPage": 39,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "accountReference": {
+        "bookTitle": "Snakes of India: The Field Guide",
+        "sourceAttachment": "Part2_121-140_c8b79cc4.pdf",
+        "printedPage": 108,
+        "pdfPage": 126,
+        "platePrintedPages": [
+          109
+        ],
+        "platePdfPages": [
+          127
+        ],
+        "plateCaptions": [
+          {
+            "printedPage": 109,
+            "pdfPage": 127,
+            "caption": "Top left: ADULT, Malaysia • Top right: JUVENILE • Bottom: Bandar Seri Begawan, Brunei",
+            "credit": "Bottom: INDRANEIL DAS • Top: KLAUS-DIETER SCHULZ"
+          }
+        ],
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "verificationStatus": "SOURCE_EXTRACTED",
+      "reviewStatus": {
+        "taxonomyReview": "PENDING",
+        "expertReview": "PENDING"
+      },
+      "safetyDisclaimer": "SOURCE_EXTRACTED book note only. Never judge whether a snake is safe or non-venomous from appearance alone; maintain a safe distance and consult a qualified local herpetologist or medical authority.",
+      "commonName": {
+        "value": "Black-tailed Trinket Snake",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 108,
+        "pdfPage": 126,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "scientificName": {
+        "value": "Coelognathus flavolineatus",
+        "checklistNameWithAuthority": "Coelognathus flavolineatus (Schlegel, 1837)",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 108,
+        "pdfPage": 126,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "smith1943Name": {
+        "value": "Elaphe flavolineata",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 21,
+        "pdfPage": 39,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "family": {
+        "value": "Colubridae",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 21,
+        "pdfPage": 39,
+        "note": "Family name taken from the book's checklist (p. 21 / PDF p. 39); not printed in the p. 108 account header.",
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "bookVenomAndRarityTag": {
+        "value": "NON VENOMOUS, UNCOMMON",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 108,
+        "pdfPage": 126,
+        "verificationStatus": "SOURCE_EXTRACTED",
+        "reviewNote": "Printed header tag from book; must never be used to declare a live sighting safe from appearance alone."
+      },
+      "appearanceAndColour": {
+        "value": "Adults have keeled scales. Narrow head; large eye has round pupil. Forebody light brown; hind body darker brown; tail black. Belly scales pale cream, scales under tail blackish-gray.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 108,
+        "pdfPage": 126,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "bodyPatterns": {
+        "value": "Three black streaks behind eye; no black cross-line on neck; young sometimes have yellow-centered black spots on sides of forebody (if present in adults, spots entirely black); distinct black tail; specimens from the Andamans lack the yellow, black-edged back stripe found on those from other parts of its range.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 108,
+        "pdfPage": 126,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "length": {
+        "hatchlingOrBirth": {
+          "printedLabel": "At hatching",
+          "value": "250-300 mm (10-12in)",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 108,
+          "pdfPage": 126,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        },
+        "adult": {
+          "printedLabel": "NOT DOCUMENTED",
+          "value": "NOT DOCUMENTED",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 108,
+          "pdfPage": 126,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        },
+        "maximum": {
+          "printedLabel": "Maximum",
+          "value": "1800 mm (71in)",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 108,
+          "pdfPage": 126,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        }
+      },
+      "scalation": {
+        "value": "Scales in 21 or 19 : 19 : 17 rows, keeled (adults). Ventrals 193-242 with strong lateral keel; anal entire; subcaudals 80-116, paired. Supralabials 9 (4th to 6th touching eye, 6th touching temporal); preocular 1; postoculars 2; temporals 2+2.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 108,
+        "pdfPage": 126,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "habitat": {
+        "value": "Terrestrial and a good climber; enters houses in search of chicken eggs (broader natural habitat NOT DOCUMENTED).",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 108,
+        "pdfPage": 126,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "geographicalDistribution": {
+        "value": "India: the Andaman Islands. Also Thailand, Myanmar, Malaysia, and western Indonesia.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 108,
+        "pdfPage": 126,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "activityAndBehaviour": {
+        "value": "Though terrestrial, a good climber. Often active after it rains. Also seen in the cool hours of the early morning and late evening. Enters houses in search of chicken eggs. Constricts prey. Breeds throughout the year; 5-12 eggs laid which hatch in 60-70 days. Defense behavior similar to that of other trinkets – body inflated vertically, forebody raised into an S shape and mouth opened. If further alarmed, may strike forcefully and repeatedly.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 108,
+        "pdfPage": 126,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "food": {
+        "value": "Chicken eggs (enters houses in search of them); juveniles eat small rodents, frogs, and lizards; adults take larger rodents, birds and bats.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 108,
+        "pdfPage": 126,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "distinguishingCharacteristics": {
+        "value": "Distinct black tail aids identification; forebody light brown grading to darker brown hindbody and black tail; three black streaks behind eye with no black cross-line on neck; Andaman specimens lack the yellow, black-edged back stripe found elsewhere in range; narrow head with large eye and round pupil; 21 or 19 : 19 : 17 keeled adult scale rows; ventrals 193-242 with strong lateral keel; anal entire; 80-116 paired subcaudals; 9 supralabials (4th to 6th touching eye, 6th touching temporal); temporals 2+2.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 108,
+        "pdfPage": 126,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "lookAlikesMentionedInBook": {
+        "value": "None.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 108,
+        "pdfPage": 126,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "generalResemblanceOrConfusion": {
+        "value": "NOT DOCUMENTED",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 108,
+        "pdfPage": 126,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "independentSourceNotes": [],
+      "uncertaintyFlags": [
+        "habitat: Natural habitat/forest type is not explicitly stated on p. 108 beyond terrestrial/climbing habits and entering houses."
+      ],
+      "missingFieldsNotDocumented": [
+        "length.adult",
+        "generalResemblanceOrConfusion"
+      ]
+    },
+    {
+      "recordId": "FG-P2-SP-011",
+      "checklistNumber": 69,
+      "checklistReference": {
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 21,
+        "pdfPage": 39,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "accountReference": {
+        "bookTitle": "Snakes of India: The Field Guide",
+        "sourceAttachment": "Part2_121-140_c8b79cc4.pdf",
+        "printedPage": 110,
+        "pdfPage": 128,
+        "platePrintedPages": [
+          111
+        ],
+        "platePdfPages": [
+          129
+        ],
+        "plateCaptions": [
+          {
+            "printedPage": 111,
+            "pdfPage": 129,
+            "caption": "ADULT - Pune, Maharashtra, India",
+            "credit": "AC"
+          }
+        ],
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "verificationStatus": "SOURCE_EXTRACTED",
+      "reviewStatus": {
+        "taxonomyReview": "PENDING",
+        "expertReview": "PENDING"
+      },
+      "safetyDisclaimer": "SOURCE_EXTRACTED book note only. Never judge whether a snake is safe or non-venomous from appearance alone; maintain a safe distance and consult a qualified local herpetologist or medical authority.",
+      "commonName": {
+        "value": "Common Trinket Snake",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 110,
+        "pdfPage": 128,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "scientificName": {
+        "value": "Coelognathus helena helena",
+        "checklistNameWithAuthority": "Coelognathus helena helena (Daudin, 1803)",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 110,
+        "pdfPage": 128,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "smith1943Name": {
+        "value": "Elaphe helena",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 21,
+        "pdfPage": 39,
+        "note": "Listed at species level in Smith (1943) on checklist p. 21 / PDF p. 39.",
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "family": {
+        "value": "Colubridae",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 21,
+        "pdfPage": 39,
+        "note": "Family name taken from the book's checklist (p. 21 / PDF p. 39); not printed in the p. 110 account header.",
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "bookVenomAndRarityTag": {
+        "value": "NON VENOMOUS, COMMON",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 110,
+        "pdfPage": 128,
+        "verificationStatus": "SOURCE_EXTRACTED",
+        "reviewNote": "Printed header tag from book; must never be used to declare a live sighting safe from appearance alone."
+      },
+      "appearanceAndColour": {
+        "value": "Slender-bodied. Scales of hind body and tail sometimes keeled. Mostly tan or olive, and chocolate brown; belly pearl white.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 110,
+        "pdfPage": 128,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "bodyPatterns": {
+        "value": "Two black stripes on neck and light bands and/or checks on forebody; hindbody has two prominent dark brown or black stripes that continue onto tail; belly pearl white.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 110,
+        "pdfPage": 128,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "length": {
+        "hatchlingOrBirth": {
+          "printedLabel": "At hatching",
+          "value": "250mm (10in)",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 110,
+          "pdfPage": 128,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        },
+        "adult": {
+          "printedLabel": "Adults",
+          "value": "700mm (28in)",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 110,
+          "pdfPage": 128,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        },
+        "maximum": {
+          "printedLabel": "Maximum",
+          "value": "1680mm (66in)",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 110,
+          "pdfPage": 128,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        }
+      },
+      "scalation": {
+        "value": "(after Schulz) Midbody scales smooth, in 23 to 27 (rarely 23 or 29) rows. Scales on hindbody and tail weakly keeled. Ventrals 210-244, angulate laterally; anal scale entire (rarely divided); subcaudals 73-100, paired. Supralabials 8-11 (5th and 6th/ 6th and 7th or rarely 4th and 5th/ 4th to 6th/ 5th to 7th touching eye; last supralabial below eye touching temporals); preocular 1; postoculars 2 (rarely 1) temporals 2+2, 2+3 or rarely 2+4.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 110,
+        "pdfPage": 128,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "habitat": {
+        "value": "In summer found in termite mounds, rock piles and crevices; during cooler months seen on leafy trees and bushes; often seen near or in human habitation.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 110,
+        "pdfPage": 128,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "geographicalDistribution": {
+        "value": "Throughout India, up to Jammu & Kashmir (Poonch) in the north, to Manipur and the Naga Hills in the Northeast. Also Nepal, Bangladesh and Sri Lanka. An old record from Pakistan needs confirmation.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 110,
+        "pdfPage": 128,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "activityAndBehaviour": {
+        "value": "Active by day and night. Lays 6-12 eggs (year round in warmer parts of range). When excited, coils forebody into a series of near vertical S shaped loops and opens mouth; may also strike repeatedly.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 110,
+        "pdfPage": 128,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "food": {
+        "value": "Prefers rats, mice, and squirrels but also eats lizards, frogs and snakes.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 110,
+        "pdfPage": 128,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "distinguishingCharacteristics": {
+        "value": "Two black stripes on neck with light bands and/or checks on forebody; two prominent dark brown or black stripes on hindbody continuing onto tail; pearl white belly; 23 to 27 (rarely 23 or 29) smooth midbody scale rows with weakly keeled scales on hindbody and tail; ventrals 210-244, angulate laterally; anal entire (rarely divided); 73-100 paired subcaudals; 8-11 supralabials (last supralabial below eye touching temporals).",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 110,
+        "pdfPage": 128,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "lookAlikesMentionedInBook": {
+        "value": "Other trinket snakes; Striped Keelback; Beddome's Keelback.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 110,
+        "pdfPage": 128,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "generalResemblanceOrConfusion": {
+        "value": "NOT DOCUMENTED",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 110,
+        "pdfPage": 128,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "independentSourceNotes": [
+        {
+          "citedSource": "Schulz (Klaus-Dieter Schulz)",
+          "note": "Scalation heading explicitly attributed as 'Scalation (after Schulz)'.",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 110,
+          "pdfPage": 128,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        }
+      ],
+      "uncertaintyFlags": [
+        "geographicalDistribution: Book flags an old record from Pakistan as needing confirmation.",
+        "scalation: Printed text on p. 110 literally reads 'in 23 to 27 (rarely 23 or 29) rows' (preserved verbatim)."
+      ],
+      "missingFieldsNotDocumented": [
+        "generalResemblanceOrConfusion"
+      ]
+    },
+    {
+      "recordId": "FG-P2-SP-012",
+      "checklistNumber": 69,
+      "checklistReference": {
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 21,
+        "pdfPage": 39,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "accountReference": {
+        "bookTitle": "Snakes of India: The Field Guide",
+        "sourceAttachment": "Part2_121-140_c8b79cc4.pdf",
+        "printedPage": 112,
+        "pdfPage": 130,
+        "platePrintedPages": [
+          113
+        ],
+        "platePdfPages": [
+          131
+        ],
+        "plateCaptions": [
+          {
+            "printedPage": 113,
+            "pdfPage": 131,
+            "caption": "ADULTS - Left and inset: Lonavla, Pune district • Right: Amboli, Sindhudurg district. Both Maharashtra, India",
+            "credit": "AC"
+          }
+        ],
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "verificationStatus": "SOURCE_EXTRACTED",
+      "reviewStatus": {
+        "taxonomyReview": "PENDING",
+        "expertReview": "PENDING"
+      },
+      "safetyDisclaimer": "SOURCE_EXTRACTED book note only. Never judge whether a snake is safe or non-venomous from appearance alone; maintain a safe distance and consult a qualified local herpetologist or medical authority.",
+      "commonName": {
+        "value": "Montane Trinket Snake",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 112,
+        "pdfPage": 130,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "scientificName": {
+        "value": "Coelognathus helena monticollaris",
+        "checklistNameWithAuthority": "Coelognathus helena monticollaris (Schulz, 1992)",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 112,
+        "pdfPage": 130,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "smith1943Name": {
+        "value": "NOT DOCUMENTED",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 21,
+        "pdfPage": 39,
+        "note": "Subspecies described by Schulz in 1992; not separately named in Smith (1943).",
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "family": {
+        "value": "Colubridae",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 21,
+        "pdfPage": 39,
+        "note": "Family name taken from the book's checklist (p. 21 / PDF p. 39); not printed in the p. 112 account header.",
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "bookVenomAndRarityTag": {
+        "value": "NON VENOMOUS, COMMON",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 112,
+        "pdfPage": 130,
+        "verificationStatus": "SOURCE_EXTRACTED",
+        "reviewNote": "Printed header tag from book; must never be used to declare a live sighting safe from appearance alone."
+      },
+      "appearanceAndColour": {
+        "value": "Slender-bodied. Scales of hind body and tail sometimes keeled. Tan or olive, and chocolate brown; belly white.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 112,
+        "pdfPage": 130,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "bodyPatterns": {
+        "value": "Banded forebody consisting of several rows of large pale yellow oval or round spots encircled with black; hind body has lateral stripes; belly white, with a series of black (often bracket-shaped) markings on each side.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 112,
+        "pdfPage": 130,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "length": {
+        "hatchlingOrBirth": {
+          "printedLabel": "NOT DOCUMENTED",
+          "value": "NOT DOCUMENTED",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 112,
+          "pdfPage": 130,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        },
+        "adult": {
+          "printedLabel": "Adult length",
+          "value": "1000mm (39in)",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 112,
+          "pdfPage": 130,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        },
+        "maximum": {
+          "printedLabel": "NOT DOCUMENTED",
+          "value": "NOT DOCUMENTED",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 112,
+          "pdfPage": 130,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        }
+      },
+      "scalation": {
+        "value": "(after Schulz) Midbody scales in 23 to 27 (rarely 23 or 29) rows, smooth. Scales on hindbody and tail weakly keeled. Ventrals 216-260, angulate laterally; anal scale entire (rarely divided); subcaudals 73-100, paired. Supralabials 8-11 (5th and 6th/ 6th and 7th or rarely 4th and 5th/ 4th to 6th/ 5th to 7th touching eye; last supralabial below eye touching temporals); preocular 1; postoculars 2 (rarely 1) temporals 2+2, 2+3, rarely 2+4.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 112,
+        "pdfPage": 130,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "habitat": {
+        "value": "In Maharashtra, has been found in evergreen forests as well as towns (Lonavla).",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 112,
+        "pdfPage": 130,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "geographicalDistribution": {
+        "value": "Endemic to India. Western Ghats (Tamil Nadu, Kerala, Karnataka, Maharashtra and Goa).",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 112,
+        "pdfPage": 130,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "activityAndBehaviour": {
+        "value": "Poorly known. Active by day and night. When excited, coils forebody into a series of near vertical S shaped loops and opens mouth; may also strike repeatedly.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 112,
+        "pdfPage": 130,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "food": {
+        "value": "Captive specimens have eaten rats and mice (wild diet NOT DOCUMENTED).",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 112,
+        "pdfPage": 130,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "distinguishingCharacteristics": {
+        "value": "Banded forebody made of several rows of large pale yellow oval or round spots encircled with black; lateral stripes on hind body; white belly with a series of black (often bracket-shaped) markings on each side; 23 to 27 (rarely 23 or 29) smooth midbody scale rows with weakly keeled hindbody/tail scales; ventrals 216-260, angulate laterally; anal entire (rarely divided); 73-100 paired subcaudals; 8-11 supralabials (last supralabial below eye touching temporals).",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 112,
+        "pdfPage": 130,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "lookAlikesMentionedInBook": {
+        "value": "Common Trinket Snake.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 112,
+        "pdfPage": 130,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "generalResemblanceOrConfusion": {
+        "value": "NOT DOCUMENTED",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 112,
+        "pdfPage": 130,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "independentSourceNotes": [
+        {
+          "citedSource": "Schulz (Klaus-Dieter Schulz)",
+          "note": "Scalation heading explicitly attributed as 'Scalation (after Schulz)'.",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 112,
+          "pdfPage": 130,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        }
+      ],
+      "uncertaintyFlags": [
+        "activityAndBehaviour: Book explicitly notes 'Poorly known'.",
+        "food: Diet documented only from captive specimens (rats and mice).",
+        "scalation: Printed text on p. 112 literally reads 'in 23 to 27 (rarely 23 or 29) rows' (preserved verbatim)."
+      ],
+      "missingFieldsNotDocumented": [
+        "smith1943Name",
+        "length.hatchlingOrBirth",
+        "length.maximum",
+        "generalResemblanceOrConfusion"
+      ]
+    },
+    {
+      "recordId": "FG-P2-SP-013",
+      "checklistNumber": 70,
+      "checklistReference": {
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 21,
+        "pdfPage": 39,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "accountReference": {
+        "bookTitle": "Snakes of India: The Field Guide",
+        "sourceAttachment": "Part2_121-140_c8b79cc4.pdf",
+        "printedPage": 114,
+        "pdfPage": 132,
+        "platePrintedPages": [
+          115
+        ],
+        "platePdfPages": [
+          133
+        ],
+        "plateCaptions": [
+          {
+            "printedPage": 115,
+            "pdfPage": 133,
+            "caption": "SUBADULT - Gandhigram village, Changlang district, Arunachal Pradesh, India",
+            "printedScientificNameOnPlate": "Orthriophis taeniurus yunnanensis",
+            "credit": "AC"
+          }
+        ],
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "verificationStatus": "SOURCE_EXTRACTED",
+      "reviewStatus": {
+        "taxonomyReview": "PENDING",
+        "expertReview": "PENDING"
+      },
+      "safetyDisclaimer": "SOURCE_EXTRACTED book note only. Never judge whether a snake is safe or non-venomous from appearance alone; maintain a safe distance and consult a qualified local herpetologist or medical authority.",
+      "commonName": {
+        "value": "Striped Trinket Snake",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 114,
+        "pdfPage": 132,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "scientificName": {
+        "value": "Orthriophis taeniurus",
+        "checklistNameWithAuthority": "Orthriophis taeniurus (Cope, 1861)",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 114,
+        "pdfPage": 132,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "smith1943Name": {
+        "value": "Elaphe taeniura",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 21,
+        "pdfPage": 39,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "family": {
+        "value": "Colubridae",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 21,
+        "pdfPage": 39,
+        "note": "Family name taken from the book's checklist (p. 21 / PDF p. 39); not printed in the p. 114 account header.",
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "bookVenomAndRarityTag": {
+        "value": "NON VENOMOUS, UNCOMMON",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 114,
+        "pdfPage": 132,
+        "verificationStatus": "SOURCE_EXTRACTED",
+        "reviewNote": "Printed header tag from book; must never be used to declare a live sighting safe from appearance alone."
+      },
+      "appearanceAndColour": {
+        "value": "Light gray, white or brown back, patterned with black or dark brown. Underside uniform yellowish-cream, sometimes spotted with black.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 114,
+        "pdfPage": 132,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "bodyPatterns": {
+        "value": "Only marking on head is broad, black stripe behind eye; no collar on neck; forebody has a series of large \"butterfly-shaped\" spots in the middle and smaller diamond-shaped spots on sides; markings break up on hind body; hindbody has pale gray stripe bordered on each side by a broad black stripe; underside uniform yellowish-cream, sometimes spotted with black.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 114,
+        "pdfPage": 132,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "length": {
+        "hatchlingOrBirth": {
+          "printedLabel": "At hatching",
+          "value": "300-450mm (12-18in)",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 114,
+          "pdfPage": 132,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        },
+        "adult": {
+          "printedLabel": "NOT DOCUMENTED",
+          "value": "NOT DOCUMENTED",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 114,
+          "pdfPage": 132,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        },
+        "maximum": {
+          "printedLabel": "Maximum",
+          "value": "1800mm (71in)",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 114,
+          "pdfPage": 132,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        }
+      },
+      "scalation": {
+        "value": "(after Schulz) Scales in 23 : 23 : 17 or 19 rows, smooth or weakly keeled. Ventrals 236-260, with strong lateral keel; anal scale divided; subcaudals 89-120. Supralabials 9, rarely 7 or 8 (4, 5 or 5, 6 touching eye); last labial below eye not touching temporals; preocular 1; subocular sometimes present; postoculars 2, rarely 3; temporals greatly variable 2+2, 2+3, 3+3, rarely 3+2, 2+4, 4+4 or 3+4.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 114,
+        "pdfPage": 132,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "habitat": {
+        "value": "Found in mountains near water, edges of forests, as well as in moist, dense vegetation (700-3100m / 2300-10,170ft); also found near human habitation and may enter houses.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 114,
+        "pdfPage": 132,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "geographicalDistribution": {
+        "value": "India: eastern Himalayas – West Bengal (Darjeeling), Sikkim, Arunachal Pradesh (Gandhigram). Found between 700-3100m (2300-10,170ft). Also China, Myanmar and Thailand.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 114,
+        "pdfPage": 132,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "activityAndBehaviour": {
+        "value": "Active by day and night. Partly arboreal. May enter houses in search of rodents or birds. If threatened, inflates throat vertically, lifts forebody off ground into S shaped coils, opens mouth, hisses, and vibrates tail tip. May also strike repeatedly. Lays 6-12 eggs.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 114,
+        "pdfPage": 132,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "food": {
+        "value": "Rodents or birds (stated as entering houses in search of rodents or birds).",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 114,
+        "pdfPage": 132,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "distinguishingCharacteristics": {
+        "value": "Only marking on head is a broad black stripe behind eye with no collar on neck (unlike look-alike Copper-headed Trinket Snake, which has a thin black collar connected to each eye by a black line in addition to the postocular stripe); forebody with large \"butterfly-shaped\" midback spots and smaller lateral diamond-shaped spots; hindbody with pale gray stripe bordered on each side by a broad black stripe; 23 : 23 : 17 or 19 smooth or weakly keeled scale rows; ventrals 236-260 with strong lateral keel; anal divided; subcaudals 89-120; last labial below eye not touching temporals.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 114,
+        "pdfPage": 132,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "lookAlikesMentionedInBook": {
+        "value": "Copper-headed Trinket Snake.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 114,
+        "pdfPage": 132,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "generalResemblanceOrConfusion": {
+        "value": "Description contrasts head pattern directly with look-alike Copper-headed Trinket Snake (which has a thin black collar connected to each eye by a black line, in addition to the stripe behind each eye).",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 114,
+        "pdfPage": 132,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "independentSourceNotes": [
+        {
+          "citedSource": "Schulz (Klaus-Dieter Schulz)",
+          "note": "Scalation heading explicitly attributed as 'Scalation (after Schulz)'.",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 114,
+          "pdfPage": 132,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        }
+      ],
+      "uncertaintyFlags": [
+        "scientificName: Text account p. 114 prints binomial 'Orthriophis taeniurus', while plate p. 115 / PDF p. 133 prints trinomial 'Orthriophis taeniurus yunnanensis' (captured separately in embeddedSubspeciesNotes as FG-P2-SUBSP-001)."
+      ],
+      "missingFieldsNotDocumented": [
+        "length.adult"
+      ]
+    },
+    {
+      "recordId": "FG-P2-SP-014",
+      "checklistNumber": 71,
+      "checklistReference": {
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 21,
+        "pdfPage": 39,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "accountReference": {
+        "bookTitle": "Snakes of India: The Field Guide",
+        "sourceAttachment": "Part2_121-140_c8b79cc4.pdf",
+        "printedPage": 116,
+        "pdfPage": 134,
+        "platePrintedPages": [
+          117
+        ],
+        "platePdfPages": [
+          135
+        ],
+        "plateCaptions": [
+          {
+            "printedPage": 117,
+            "pdfPage": 135,
+            "caption": "ADULT - Nepal",
+            "credit": "FRANK TILLACK"
+          }
+        ],
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "verificationStatus": "SOURCE_EXTRACTED",
+      "reviewStatus": {
+        "taxonomyReview": "PENDING",
+        "expertReview": "PENDING"
+      },
+      "safetyDisclaimer": "SOURCE_EXTRACTED book note only. Never judge whether a snake is safe or non-venomous from appearance alone; maintain a safe distance and consult a qualified local herpetologist or medical authority.",
+      "commonName": {
+        "value": "Himalayan Trinket Snake",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 116,
+        "pdfPage": 134,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "scientificName": {
+        "value": "Orthriophis hodgsonii",
+        "checklistNameWithAuthority": "Orthriophis hodgsonii (Günther, 1860)",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 116,
+        "pdfPage": 134,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "smith1943Name": {
+        "value": "Elaphe hodgsoni",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 21,
+        "pdfPage": 39,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "family": {
+        "value": "Colubridae",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 21,
+        "pdfPage": 39,
+        "note": "Family name taken from the book's checklist (p. 21 / PDF p. 39); not printed in the p. 116 account header.",
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "bookVenomAndRarityTag": {
+        "value": "NON VENOMOUS, COMMON",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 116,
+        "pdfPage": 134,
+        "verificationStatus": "SOURCE_EXTRACTED",
+        "reviewNote": "Printed header tag from book; must never be used to declare a live sighting safe from appearance alone."
+      },
+      "appearanceAndColour": {
+        "value": "Slender-bodied; scales smooth or weakly keeled. Elongate head slightly broader than neck; eye has round pupil. Yellowish- to olive-brown back. Lip scales and underside yellowish. Outer edges of belly scales distinctly keeled (turned upwards at a sharp angle), sometimes edged or spotted with black. Underside of tail reddish-brown to black. Some specimens from Nepal are gray.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 116,
+        "pdfPage": 134,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "bodyPatterns": {
+        "value": "Many dorsal scales edged with black or white, grouped together to form cross-bands or a mesh-like pattern; sometimes a central dark blotch on top of head; outer edges of belly scales sometimes edged or spotted with black; some Nepal specimens are gray with an indistinct brown stripe on each side of body; juveniles may resemble adults (with more distinct markings on scale edges), may be gray with thin black lines, or may have midbody marked with four rows of reddish-brown blotches changing into four black lines towards tail.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 116,
+        "pdfPage": 134,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "length": {
+        "hatchlingOrBirth": {
+          "printedLabel": "At hatching",
+          "value": "300mm (12in)",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 116,
+          "pdfPage": 134,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        },
+        "adult": {
+          "printedLabel": "Adults",
+          "value": "1200-1600mm (47-63in)",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 116,
+          "pdfPage": 134,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        },
+        "maximum": {
+          "printedLabel": "Maximum",
+          "value": "2100mm (83in)",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 116,
+          "pdfPage": 134,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        }
+      },
+      "scalation": {
+        "value": "Scales in 21 or 23 : 23 : 17 rows, smooth or faintly keeled. Ventrals 228-247 with strong lateral keel; anal scale divided; subcaudals 72-92, paired. Supralabials 8 rarely 9 (4th and 5th, 3rd and 4th, 3rd to 5th, or 4th to 6th touching eye); last supralabial below eye not touching temporals; one large preocular; rarely a small subocular in front of preocular; postoculars 2; temporals 2+2 or 2+3, rarely 3+3, 1+3 or 2+4.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 116,
+        "pdfPage": 134,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "habitat": {
+        "value": "A montane form (1000-3200m / 3280-10,500ft), found in moist deciduous forests, moist oak forests, dry coniferous forests, near urban habitation and edges of agricultural fields close to water.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 116,
+        "pdfPage": 134,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "geographicalDistribution": {
+        "value": "India: recorded from Jammu & Kashmir (near Kargil, Ladakh, Srinagar, Poonch), northern Punjab, Himachal Pradesh (Shimla, Dharamshala), Uttaranchal (Mussoorie, Almora, Garhwal, Nainital), possibly northern Uttar Pradesh and Bihar, West Bengal (Darjeeling), Sikkim, Meghalaya (Garo Hills). Outside India: Nepal and Tibet. Found between 1000-3200m (3280-10,500ft). Two records of 4600m (15,090ft) and 5000m (16,400ft) are possibly incorrect and need confirmation.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 116,
+        "pdfPage": 134,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "activityAndBehaviour": {
+        "value": "Poorly known. Diurnal. A captive snake laid and guarded six eggs that hatched in about 130 days.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 116,
+        "pdfPage": 134,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "food": {
+        "value": "Rodents, toads and skinks.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 116,
+        "pdfPage": 134,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "distinguishingCharacteristics": {
+        "value": "Elongate head slightly broader than neck with round eye pupil; outer edges of belly scales distinctly keeled (turned upwards at a sharp angle); yellowish- to olive-brown back with black/white scale edges forming cross-bands or mesh-like pattern; reddish-brown to black underside of tail; 21 or 23 : 23 : 17 smooth or faintly keeled scale rows; ventrals 228-247 with strong lateral keel; anal divided; 72-92 paired subcaudals; 8 (rarely 9) supralabials with last supralabial below eye not touching temporals; one large preocular.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 116,
+        "pdfPage": 134,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "lookAlikesMentionedInBook": {
+        "value": "Common Trinket Snake.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 116,
+        "pdfPage": 134,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "generalResemblanceOrConfusion": {
+        "value": "NOT DOCUMENTED",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 116,
+        "pdfPage": 134,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "independentSourceNotes": [],
+      "uncertaintyFlags": [
+        "activityAndBehaviour: Book explicitly notes 'Poorly known'.",
+        "geographicalDistribution: Northern Uttar Pradesh and Bihar are listed as 'possibly'; two high-altitude records of 4600m (15,090ft) and 5000m (16,400ft) are flagged as possibly incorrect and needing confirmation."
+      ],
+      "missingFieldsNotDocumented": [
+        "generalResemblanceOrConfusion"
+      ]
+    },
+    {
+      "recordId": "FG-P2-SP-015",
+      "checklistNumber": 72,
+      "checklistReference": {
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 21,
+        "pdfPage": 39,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "accountReference": {
+        "bookTitle": "Snakes of India: The Field Guide",
+        "sourceAttachment": "Part2_121-140_c8b79cc4.pdf",
+        "printedPage": 118,
+        "pdfPage": 136,
+        "platePrintedPages": [
+          119
+        ],
+        "platePdfPages": [
+          137
+        ],
+        "plateCaptions": [
+          {
+            "printedPage": 119,
+            "pdfPage": 137,
+            "caption": "ADULT - Nepal",
+            "credit": "FRANK TILLACK"
+          }
+        ],
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "verificationStatus": "SOURCE_EXTRACTED",
+      "reviewStatus": {
+        "taxonomyReview": "PENDING",
+        "expertReview": "PENDING"
+      },
+      "safetyDisclaimer": "SOURCE_EXTRACTED book note only. Never judge whether a snake is safe or non-venomous from appearance alone; maintain a safe distance and consult a qualified local herpetologist or medical authority.",
+      "commonName": {
+        "value": "Eastern Trinket Snake",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 118,
+        "pdfPage": 136,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "scientificName": {
+        "value": "Orthriophis cantoris",
+        "checklistNameWithAuthority": "Orthriophis cantoris (Cantor, 1839)",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 118,
+        "pdfPage": 136,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "smith1943Name": {
+        "value": "Elaphe cantoris",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 21,
+        "pdfPage": 39,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "family": {
+        "value": "Colubridae",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 21,
+        "pdfPage": 39,
+        "note": "Family name taken from the book's checklist (p. 21 / PDF p. 39); not printed in the p. 118 account header.",
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "bookVenomAndRarityTag": {
+        "value": "NON VENOMOUS, UNCOMMON",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 118,
+        "pdfPage": 136,
+        "verificationStatus": "SOURCE_EXTRACTED",
+        "reviewNote": "Printed header tag from book; must never be used to declare a live sighting safe from appearance alone."
+      },
+      "appearanceAndColour": {
+        "value": "Scales smooth or weakly keeled. Head elongate, slightly broader than neck; eye often red with round black pupil. Top of head uniform olive-brown or gray. Lip scales paler, sometime yellow or reddish. Underside of head yellow to orange. Belly scales initially yellowish, bluish-gray towards the tail; underside of tail sometimes pink. Occasionally underside entirely dark brown or black. Colors and pattern dull on older snakes.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 118,
+        "pdfPage": 136,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "bodyPatterns": {
+        "value": "Forebody pattern distinctly different to rest of body and tail: forebody grayish- or yellowish-brown, boldly marked with a series of single or paired, dark- or reddish-brown oval or squarish blotches on midback, with smaller alternating spots on sides and white interscale skin and some scale edges; rest of upper body and tail yellowish-brown, dark gray or black with narrow white, yellowish-brown or black cross-bands (sometimes with red centers); scales on belly and under tail sometimes spotted with brown or black (occasionally entirely dark brown or black); pattern dull on older snakes.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 118,
+        "pdfPage": 136,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "length": {
+        "hatchlingOrBirth": {
+          "printedLabel": "At hatching",
+          "value": "380mm (15in)",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 118,
+          "pdfPage": 136,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        },
+        "adult": {
+          "printedLabel": "Adults",
+          "value": "1500-1600mm (59-63in)",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 118,
+          "pdfPage": 136,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        },
+        "maximum": {
+          "printedLabel": "Maximum",
+          "value": "1960mm (77in)",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 118,
+          "pdfPage": 136,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        }
+      },
+      "scalation": {
+        "value": "Scales in 19 or 21 : 19 or 21 : 17 rows, smooth or faintly keeled. Ventrals 212-236, laterally keeled; anal usually undivided; subcaudals 62-88, paired. Supralabials 8 or 9 (4, 5 or 3–5 touching eye); last supralabial below eye not touching temporals; one large preocular; often with a subocular and sometimes an additional presubocular; postoculars 2; temporals 2+2 or 2+3.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 118,
+        "pdfPage": 136,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "habitat": {
+        "value": "Dense primary montane forests, secondary forests, near houses and agricultural fields (between 1000-2300m / 3280-7550ft); mostly terrestrial.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 118,
+        "pdfPage": 136,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "geographicalDistribution": {
+        "value": "India: West Bengal (around Darjeeling), Sikkim, Meghalaya, Nagaland and Arunachal Pradesh. Also Nepal and Myanmar. Between 1000-2300m (3280-7550ft).",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 118,
+        "pdfPage": 136,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "activityAndBehaviour": {
+        "value": "Poorly known in the wild. Mainly active in the early morning. Mostly terrestrial. Kills prey by constriction (observed in captive specimens). Lays 5-10 eggs June-July; eggs hatched in 84-102 days at incubation temperature of 24° to 30°C.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 118,
+        "pdfPage": 136,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "food": {
+        "value": "Captive specimens fed on subadult mice, killing by constriction (wild diet NOT DOCUMENTED).",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 118,
+        "pdfPage": 136,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "distinguishingCharacteristics": {
+        "value": "Eye often red with round black pupil; forebody pattern (bold oval/squarish blotches with alternating lateral spots) distinctly different from rest of body and tail (narrow cross-bands, sometimes with red centers); uniform olive-brown or gray head top with yellow-to-orange chin/underside of head; 19 or 21 : 19 or 21 : 17 smooth or faintly keeled scale rows; ventrals 212-236, laterally keeled; anal usually undivided; 62-88 paired subcaudals; last supralabial below eye not touching temporals; often with subocular and sometimes additional presubocular.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 118,
+        "pdfPage": 136,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "lookAlikesMentionedInBook": {
+        "value": "Other trinket snakes.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 118,
+        "pdfPage": 136,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "generalResemblanceOrConfusion": {
+        "value": "NOT DOCUMENTED",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 118,
+        "pdfPage": 136,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "independentSourceNotes": [],
+      "uncertaintyFlags": [
+        "activityAndBehaviour: Book explicitly notes 'Poorly known in the wild'.",
+        "food: Diet documented only from captive specimens (subadult mice)."
+      ],
+      "missingFieldsNotDocumented": [
+        "generalResemblanceOrConfusion"
+      ]
+    },
+    {
+      "recordId": "FG-P2-SP-016",
+      "checklistNumber": 73,
+      "checklistReference": {
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 21,
+        "pdfPage": 39,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "accountReference": {
+        "bookTitle": "Snakes of India: The Field Guide",
+        "sourceAttachment": "Part2_121-140_c8b79cc4.pdf",
+        "printedPage": 120,
+        "pdfPage": 138,
+        "platePrintedPages": [
+          121
+        ],
+        "platePdfPages": [
+          139
+        ],
+        "plateCaptions": [
+          {
+            "printedPage": 121,
+            "pdfPage": 139,
+            "caption": "ADULT - Near Vijoynagar, Changlang district, Arunachal Pradesh, India",
+            "credit": "AC"
+          }
+        ],
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "verificationStatus": "SOURCE_EXTRACTED",
+      "reviewStatus": {
+        "taxonomyReview": "PENDING",
+        "expertReview": "PENDING"
+      },
+      "safetyDisclaimer": "SOURCE_EXTRACTED book note only. Never judge whether a snake is safe or non-venomous from appearance alone; maintain a safe distance and consult a qualified local herpetologist or medical authority.",
+      "commonName": {
+        "value": "Banded Trinket Snake",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 120,
+        "pdfPage": 138,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "scientificName": {
+        "value": "Elaphe porphyracea*",
+        "checklistNameWithAuthority": "Elaphe porphyracea (Cantor, 1839)",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 120,
+        "pdfPage": 138,
+        "note": "Asterisk printed on p. 120 refers to the taxonomic footnote on Oreophis (Utiger et al. 2002) vs. Elaphe; plate p. 121 prints 'Elaphe porphyracea' without asterisk.",
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "smith1943Name": {
+        "value": "Elaphe porphyracea",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 21,
+        "pdfPage": 39,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "family": {
+        "value": "Colubridae",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 21,
+        "pdfPage": 39,
+        "note": "Family name taken from the book's checklist (p. 21 / PDF p. 39); not printed in the p. 120 account header.",
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "bookVenomAndRarityTag": {
+        "value": "NON VENOMOUS, UNCOMMON",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 120,
+        "pdfPage": 138,
+        "verificationStatus": "SOURCE_EXTRACTED",
+        "reviewNote": "Printed header tag from book; must never be used to declare a live sighting safe from appearance alone."
+      },
+      "appearanceAndColour": {
+        "value": "Strikingly colored. Eye has round pupil. Pink, red or reddish-brown above. Underside glossy white.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 120,
+        "pdfPage": 138,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "bodyPatterns": {
+        "value": "Broad, darker pink cross-bands bordered by thin black cross-lines; hindbody has two additional narrow black stripes; head has three narrow black lines (the two starting behind eye join first black cross-line on neck); young have entirely black bands with white or yellow edges; underside glossy white.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 120,
+        "pdfPage": 138,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "length": {
+        "hatchlingOrBirth": {
+          "printedLabel": "At hatching",
+          "value": "250-300mm (10-12in)",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 120,
+          "pdfPage": 138,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        },
+        "adult": {
+          "printedLabel": "Adults",
+          "value": "800-900mm (32-35in)",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 120,
+          "pdfPage": 138,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        },
+        "maximum": {
+          "printedLabel": "Maximum",
+          "value": "1200mm (47in)",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 120,
+          "pdfPage": 138,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        }
+      },
+      "scalation": {
+        "value": "(after Schulz) Scales in 19 : 19 : 17 or 15 rows, smooth (sometimes very weakly keeled on back). Ventrals 179-217, not angulate laterally; anal scale divided; subcaudals 52-80, paired. Supralabials 7-8, rarely 9 or 10 (4th and 5th, rarely 3rd and 4th, 5th and 6th or 4th to 6th touching eye); last labial below eye not touching temporals; preocular 1; postoculars 2; temporals 1+2, rarely 1+3.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 120,
+        "pdfPage": 138,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "habitat": {
+        "value": "Tropical mountain forests along edges of low, dense vegetation (from 1000-2600m / 3280-8530ft); terrestrial.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 120,
+        "pdfPage": 138,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "geographicalDistribution": {
+        "value": "India: from Sikkim and West Bengal (Darjeeling district) to Manipur, Meghalaya, Nagaland and Arunachal Pradesh. Also China, Nepal, Myanmar, Thailand, Malaysia, and Sumatra. Found from 1000-2600m (3280-8530ft).",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 120,
+        "pdfPage": 138,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "activityAndBehaviour": {
+        "value": "(after Schulz) Active in the early morning and evening. Terrestrial. Lays 3-7 eggs in June or July, which hatch in 50-60 days. When stressed, may coil tail and hindbody like a flat watch-spring. Secretive and inoffensive.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 120,
+        "pdfPage": 138,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "food": {
+        "value": "Small mammals like shrews and mice.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 120,
+        "pdfPage": 138,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "distinguishingCharacteristics": {
+        "value": "Pink, red or reddish-brown back with broad darker pink cross-bands bordered by thin black cross-lines; two additional narrow black stripes on hindbody; three narrow black lines on head (postocular pair joining first neck cross-line); glossy white underside; round pupil; 19 : 19 : 17 or 15 smooth (sometimes very weakly keeled) scale rows; ventrals 179-217, NOT angulate laterally; anal divided; 52-80 paired subcaudals; 7-8 (rarely 9-10) supralabials with last labial below eye not touching temporals; temporals 1+2 (rarely 1+3).",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 120,
+        "pdfPage": 138,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "lookAlikesMentionedInBook": {
+        "value": "None.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 120,
+        "pdfPage": 138,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "generalResemblanceOrConfusion": {
+        "value": "NOT DOCUMENTED",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 120,
+        "pdfPage": 138,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "independentSourceNotes": [
+        {
+          "citedSource": "Schulz (Klaus-Dieter Schulz)",
+          "note": "Both 'Scalation (after Schulz)' and 'Natural History/ Behavior (after Schulz)' headings explicitly attributed.",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 120,
+          "pdfPage": 138,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        },
+        {
+          "citedSource": "N. Helfenberger & F. Tillack (in litt.) / Utiger et al. 2002 / Dugés 1897 / Garman",
+          "note": "Footnote: 'The generic name Oreophis (proposed by Utiger et. al. 2002) is preoccupied by Oreophis boulengeri Dugés 1897, a synonym of Lampropeltis mexicana (Garman). This species should be referred to Elaphe pending further action (N. Helfenberger and F. Tillack, in litt.).'",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 120,
+          "pdfPage": 138,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        }
+      ],
+      "uncertaintyFlags": [
+        "scientificName: Generic placement flagged in book footnote (Oreophis preoccupied; referred to Elaphe pending further action). Subspecies Elaphe porphyracea porphyracea is preserved separately in embeddedSubspeciesNotes as FG-P2-SUBSP-002."
+      ],
+      "missingFieldsNotDocumented": [
+        "generalResemblanceOrConfusion"
+      ]
+    },
+    {
+      "recordId": "FG-P2-SP-017",
+      "checklistNumber": 74,
+      "checklistReference": {
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 21,
+        "pdfPage": 39,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "accountReference": {
+        "bookTitle": "Snakes of India: The Field Guide",
+        "sourceAttachment": "Part2_121-140_c8b79cc4.pdf",
+        "printedPage": 122,
+        "pdfPage": 140,
+        "platePrintedPages": [],
+        "platePdfPages": [],
+        "plateCaptions": [],
+        "boundaryNote": "Complete text account ends on the last page of Part2_121-140.pdf (printed p. 122 / PDF p. 140). Photo plate(s) continue in Part2_141-160.pdf starting at printed p. 123 / PDF p. 141.",
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "verificationStatus": "SOURCE_EXTRACTED",
+      "reviewStatus": {
+        "taxonomyReview": "PENDING",
+        "expertReview": "PENDING"
+      },
+      "safetyDisclaimer": "SOURCE_EXTRACTED book note only. Never judge whether a snake is safe or non-venomous from appearance alone; maintain a safe distance and consult a qualified local herpetologist or medical authority.",
+      "commonName": {
+        "value": "Mandarin Trinket Snake",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 122,
+        "pdfPage": 140,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "scientificName": {
+        "value": "Euprepiophis mandarinus",
+        "checklistNameWithAuthority": "Euprepiophis mandarinus (Cantor, 1840)",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 122,
+        "pdfPage": 140,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "smith1943Name": {
+        "value": "Elaphe mandarina",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 21,
+        "pdfPage": 39,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "family": {
+        "value": "Colubridae",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 21,
+        "pdfPage": 39,
+        "note": "Family name taken from the book's checklist (p. 21 / PDF p. 39); not printed in the p. 122 account header.",
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "bookVenomAndRarityTag": {
+        "value": "NON VENOMOUS, RARE",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 122,
+        "pdfPage": 140,
+        "verificationStatus": "SOURCE_EXTRACTED",
+        "reviewNote": "Printed header tag from book; must never be used to declare a live sighting safe from appearance alone."
+      },
+      "appearanceAndColour": {
+        "value": "Short head, very slightly broader than neck; snout rounded; tail short. Upper body color variable (shades of gray or brown above). Underside ivory-white or yellow.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 122,
+        "pdfPage": 140,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "bodyPatterns": {
+        "value": "Series of large black, diamond-shaped marks enclosing oval, rounded or squarish yellow spots, with narrow yellow outer margins; head has three black markings – a band across snout, a crescent-shaped mark passing through eye after which it divides into two, and a forward-pointing Λ shaped mark on neck; underside ivory-white or yellow with large black rectangular spots which join or alternate.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 122,
+        "pdfPage": 140,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "length": {
+        "hatchlingOrBirth": {
+          "printedLabel": "At hatching",
+          "value": "300mm (12in)",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 122,
+          "pdfPage": 140,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        },
+        "adult": {
+          "printedLabel": "Adults",
+          "value": "1000-1200mm (39-47in)",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 122,
+          "pdfPage": 140,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        },
+        "maximum": {
+          "printedLabel": "Maximum",
+          "value": "1740mm (69in)",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 122,
+          "pdfPage": 140,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        }
+      },
+      "scalation": {
+        "value": "(after Schulz) Scales 23 or 21 : 23 or 21 : 19 or 17 (rarely 21) rows, mostly smooth (rarely some weakly keeled). Ventrals 200-241; anal divided; subcaudals 59-82, paired. Rostral large; supralabials 7 (3rd and 4th touching eye) or 8 (4th and 5th touching eye) rarely 6; loreal very small, or absent; preocular 1; postoculars 1 or 2; temporals 2+2 or 2+3.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 122,
+        "pdfPage": 140,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "habitat": {
+        "value": "Subtropical and montane forests (500m-3000m / 1640-9840ft); found on forest paths, in rocky areas with dense vegetation, rubble, holes in the ground and agricultural areas.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 122,
+        "pdfPage": 140,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "geographicalDistribution": {
+        "value": "India: only recorded from eastern Arunachal Pradesh (Changlang district) between 500m-3000m (1640-9840ft). Also Myanmar, China and Taiwan.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 122,
+        "pdfPage": 140,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "activityAndBehaviour": {
+        "value": "Active in the morning and early evening. Secretive, enters rodent burrows to eat newborn rodents. Prey grasped and constricted with one or two body coils; may also press prey against firm object until prey dies. Males grasp females by the neck while mating. Lays 6-10 eggs. If threatened, may vibrate tail and/or bite.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 122,
+        "pdfPage": 140,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "food": {
+        "value": "Mice and shrews (including newborn rodents in rodent burrows).",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 122,
+        "pdfPage": 140,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "distinguishingCharacteristics": {
+        "value": "Short head, rounded snout, short tail; distinctive dorsal pattern of large black diamond-shaped marks enclosing yellow oval/rounded/squarish spots with narrow yellow outer margins; three black head markings (snout band, divided eye crescent, forward-pointing Λ mark on neck); ivory-white or yellow underside with large black rectangular spots; 23 or 21 : 23 or 21 : 19 or 17 (rarely 21) mostly smooth scale rows; ventrals 200-241; anal divided; 59-82 paired subcaudals; large rostral; 7 or 8 (rarely 6) supralabials; loreal very small or absent.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 122,
+        "pdfPage": 140,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "lookAlikesMentionedInBook": {
+        "value": "Juvenile King Cobra.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 122,
+        "pdfPage": 140,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "generalResemblanceOrConfusion": {
+        "value": "Easily mistaken for a kukri snake (Oligodon spp.) because of head pattern.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 122,
+        "pdfPage": 140,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "independentSourceNotes": [
+        {
+          "citedSource": "Schulz (Klaus-Dieter Schulz)",
+          "note": "Scalation heading explicitly attributed as 'Scalation (after Schulz)'.",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 122,
+          "pdfPage": 140,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        }
+      ],
+      "uncertaintyFlags": [],
+      "missingFieldsNotDocumented": [
+        "platePrintedPages (photo plate continues in Part2_141-160.pdf starting printed p. 123 / PDF p. 141)"
+      ]
+    }
+  ],
+  "embeddedSubspeciesNotes": [
+    {
+      "noteId": "FG-P2-SUBSP-001",
+      "parentSpeciesRecordId": "FG-P2-SP-013",
+      "checklistNumber": 70,
+      "commonName": {
+        "value": "Striped Trinket Snake (Checklist common name: Yunnan Striped Trinket Snake)",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 115,
+        "pdfPage": 133,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "scientificName": {
+        "value": "Orthriophis taeniurus yunnanensis",
+        "checklistNameWithAuthority": "Orthriophis taeniurus yunnanensis (Anderson, 1879)",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 115,
+        "pdfPage": 133,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "family": {
+        "value": "Colubridae",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 21,
+        "pdfPage": 39,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "accountReference": {
+        "bookTitle": "Snakes of India: The Field Guide",
+        "sourceAttachment": "Part2_121-140_c8b79cc4.pdf",
+        "printedPage": 115,
+        "pdfPage": 133,
+        "note": "Trinomial subspecies name 'Orthriophis taeniurus yunnanensis' is explicitly printed on the photo plate (p. 115 / PDF p. 133) accompanying the Striped Trinket Snake account (p. 114 / PDF p. 132, which prints binomial 'Orthriophis taeniurus').",
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "verificationStatus": "SOURCE_EXTRACTED",
+      "reviewStatus": {
+        "taxonomyReview": "PENDING",
+        "expertReview": "PENDING"
+      },
+      "subspeciesNote": {
+        "value": "Plate p. 115 / PDF p. 133 identifies the photographed specimen (SUBADULT - Gandhigram village, Changlang district, Arunachal Pradesh, India; credit AC) as Orthriophis taeniurus yunnanensis. Checklist p. 21 / PDF p. 39 lists Orthriophis taeniurus yunnanensis (Anderson, 1879) as 'Yunnan Striped Trinket Snake'.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 115,
+        "pdfPage": 133,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      }
+    },
+    {
+      "noteId": "FG-P2-SUBSP-002",
+      "parentSpeciesRecordId": "FG-P2-SP-016",
+      "checklistNumber": 73,
+      "commonName": {
+        "value": "Banded Trinket Snake (Checklist common name: Western Banded Trinket Snake)",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 120,
+        "pdfPage": 138,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "scientificName": {
+        "value": "Elaphe porphyracea porphyracea",
+        "checklistNameWithAuthority": "Elaphe porphyracea porphyracea (Cantor, 1839)",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 120,
+        "pdfPage": 138,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "family": {
+        "value": "Colubridae",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 21,
+        "pdfPage": 39,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "accountReference": {
+        "bookTitle": "Snakes of India: The Field Guide",
+        "sourceAttachment": "Part2_121-140_c8b79cc4.pdf",
+        "printedPage": 120,
+        "pdfPage": 138,
+        "note": "Explicitly documented as an embedded subspecies statement at the end of the Description section inside the Banded Trinket Snake account on p. 120 / PDF p. 138.",
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "verificationStatus": "SOURCE_EXTRACTED",
+      "reviewStatus": {
+        "taxonomyReview": "PENDING",
+        "expertReview": "PENDING"
+      },
+      "subspeciesNote": {
+        "value": "Book explicitly states on p. 120: '*Of the seven subspecies known, only one (Elaphe porphyracea porphyracea) is found in India.' Checklist p. 21 / PDF p. 39 lists Elaphe porphyracea porphyracea (Cantor, 1839) as 'Western Banded Trinket Snake'.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 120,
+        "pdfPage": 138,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      }
+    }
+  ]
+}

@@ -1,0 +1,609 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Syne", system-ui, -apple-system, sans-serif;
+  --font-serif: "Syne", system-ui, -apple-system, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-forest-black: #040a07;
+  --color-canopy: #07120c;
+  --color-forest: #0b1a12;
+  --color-deep-green: #10261b;
+  --color-emerald: #10b981;
+  --color-mint: #34d399;
+  --color-soft-mint: #ecfdf5;
+  --color-cyan-scan: #0891b2;
+  --color-amber: #f59e0b;
+  --color-sos: #e11d48;
+  --color-sos-dark: #be123c;
+}
+
+:root {
+  --si-canvas: #040a07;
+  --si-surface: #07120c;
+  --si-surface-elevated: #0b1a12;
+  --si-surface-muted: #10261b;
+  --si-border-hairline: rgba(52, 211, 153, 0.16);
+  --si-border-strong: rgba(52, 211, 153, 0.38);
+  --si-text-primary: #ecfdf5;
+  --si-text-secondary: rgba(236, 253, 245, 0.86);
+  --si-text-muted: rgba(167, 243, 208, 0.78);
+  --si-emerald: #10b981;
+  --si-mint: #34d399;
+  --si-cyan: #0891b2;
+  --si-amber: #f59e0b;
+  --si-sos: #e11d48;
+  --si-sos-hover: #be123c;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    font-size: 16px;
+    background-color: var(--si-canvas);
+    color: var(--si-text-primary);
+    scroll-behavior: smooth;
+    color-scheme: dark;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: var(--si-canvas);
+    color: var(--si-text-primary);
+    font-size: 1rem;
+    letter-spacing: 0.005em;
+    line-height: 1.65;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+
+  *:focus-visible {
+    outline: 2px solid #34d399;
+    outline-offset: 2px;
+  }
+
+  select option {
+    background-color: #07120c;
+    color: #ecfdf5;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+/* Shared global typography & readable section kicker tokens */
+.si-kicker {
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(110, 231, 183, 0.92);
+}
+
+.si-hero-title {
+  font-family: var(--font-display);
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  line-height: 1.1;
+  color: #ecfdf5;
+}
+
+/* Subtle hexagonal snake-scale pattern for dark forest surfaces */
+.hex-scale-bg,
+.scale-pattern-dark {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='50' viewBox='0 0 44 50'%3E%3Cpath d='M22 1 L43 13 L43 37 L22 49 L1 37 L1 13 Z' fill='none' stroke='%2334d399' stroke-opacity='0.05' stroke-width='0.85'/%3E%3Cpath d='M22 8 L35 16 L22 42 L9 16 Z' fill='none' stroke='%2310b981' stroke-opacity='0.03' stroke-width='0.7'/%3E%3C/svg%3E");
+  background-size: 44px 50px;
+}
+
+.hex-scale-subtle {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='52' height='60' viewBox='0 0 52 60'%3E%3Cpath d='M26 1 L51 15.5 L51 44.5 L26 59 L1 44.5 L1 15.5 Z' fill='none' stroke='%2334d399' stroke-opacity='0.04' stroke-width='0.8'/%3E%3C/svg%3E");
+  background-size: 52px 60px;
+}
+
+/* Full-viewport snake-scale background mesh */
+#snake-scale-mesh {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='64' viewBox='0 0 56 64'%3E%3Cpath d='M28 2 L54 17 L54 47 L28 62 L2 47 L2 17 Z' fill='none' stroke='%2334d399' stroke-opacity='0.04' stroke-width='0.8'/%3E%3Cpath d='M28 11 L43 22 L28 53 L13 22 Z' fill='none' stroke='%2310b981' stroke-opacity='0.025' stroke-width='0.65'/%3E%3C/svg%3E");
+  background-size: 56px 64px;
+}
+
+/* Slowly crossfading forest background slides with subtle organic drift */
+@keyframes canopyDrift {
+  0% {
+    transform: scale(1.03) translate3d(0, 0, 0);
+  }
+  50% {
+    transform: scale(1.08) translate3d(-1.1%, -0.7%, 0);
+  }
+  100% {
+    transform: scale(1.03) translate3d(0, 0, 0);
+  }
+}
+
+.snake-bg-slide {
+  transition: opacity 1.8s ease-in-out;
+  will-change: opacity, transform;
+  animation: canopyDrift 28s ease-in-out infinite;
+}
+
+/* Crisp dark forest-green translucent surfaces matching reference architecture */
+.glass-panel {
+  background: linear-gradient(160deg, rgba(11, 26, 18, 0.78) 0%, rgba(7, 17, 12, 0.9) 100%);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(52, 211, 153, 0.14);
+  box-shadow:
+    inset 0 1px 0 rgba(236, 253, 245, 0.04),
+    0 12px 32px rgba(0, 0, 0, 0.34);
+}
+
+.glass-panel-elevated {
+  background: linear-gradient(165deg, rgba(13, 30, 21, 0.88) 0%, rgba(6, 15, 10, 0.95) 100%);
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+  border: 1px solid rgba(52, 211, 153, 0.2);
+  box-shadow:
+    inset 0 1px 0 rgba(236, 253, 245, 0.06),
+    0 18px 44px rgba(0, 0, 0, 0.45);
+}
+
+.glass-panel-sos {
+  background: linear-gradient(155deg, rgba(136, 19, 55, 0.26) 0%, rgba(10, 20, 15, 0.93) 100%);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(244, 63, 94, 0.34);
+  box-shadow:
+    inset 0 1px 0 rgba(254, 205, 211, 0.07),
+    0 14px 36px rgba(0, 0, 0, 0.42);
+}
+
+/* Semantic shared card surfaces */
+.surface-hero-banner {
+  background: radial-gradient(
+      ellipse 70% 90% at 88% 18%,
+      rgba(16, 185, 129, 0.12) 0%,
+      transparent 60%
+    ),
+    linear-gradient(155deg, rgba(10, 24, 17, 0.9) 0%, rgba(6, 14, 10, 0.95) 100%);
+  border: 1px solid rgba(52, 211, 153, 0.16);
+  box-shadow:
+    inset 0 1px 0 rgba(236, 253, 245, 0.05),
+    0 16px 40px rgba(0, 0, 0, 0.38);
+}
+
+.surface-venom-card {
+  background: radial-gradient(
+      ellipse 65% 85% at 15% 15%,
+      rgba(225, 29, 72, 0.12) 0%,
+      transparent 65%
+    ),
+    linear-gradient(160deg, rgba(28, 14, 19, 0.88) 0%, rgba(8, 15, 12, 0.94) 100%);
+  border: 1px solid rgba(244, 63, 94, 0.3);
+}
+
+.surface-triage-amber {
+  background: linear-gradient(
+    155deg,
+    rgba(245, 158, 11, 0.1) 0%,
+    rgba(12, 20, 14, 0.9) 100%
+  );
+  border: 1px solid rgba(245, 158, 11, 0.3);
+}
+
+.nav-rail-shell {
+  background: linear-gradient(180deg, rgba(8, 20, 14, 0.9) 0%, rgba(6, 15, 10, 0.94) 100%);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(52, 211, 153, 0.15);
+  box-shadow:
+    inset 0 1px 0 rgba(236, 253, 245, 0.04),
+    0 10px 28px rgba(0, 0, 0, 0.35);
+}
+
+/* Primary Action Buttons */
+.btn-sos-primary {
+  background: linear-gradient(180deg, #f43f5e 0%, #e11d48 100%);
+  color: #ffffff;
+  border: 1px solid rgba(253, 164, 175, 0.35);
+  box-shadow:
+    0 0 0 1px rgba(225, 29, 72, 0.28),
+    0 8px 24px rgba(225, 29, 72, 0.28);
+  transition: transform 0.18s cubic-bezier(0.16, 1, 0.3, 1), filter 0.18s ease, box-shadow 0.18s ease;
+}
+
+.btn-sos-primary:hover {
+  filter: brightness(1.06);
+  box-shadow:
+    0 0 0 1px rgba(251, 113, 133, 0.45),
+    0 12px 28px rgba(225, 29, 72, 0.38);
+}
+
+.btn-scanner-primary {
+  background: linear-gradient(180deg, #06b6d4 0%, #0891b2 100%);
+  color: #041014;
+  border: 1px solid rgba(103, 232, 249, 0.35);
+  box-shadow: 0 8px 24px rgba(8, 145, 178, 0.24);
+  transition: transform 0.18s cubic-bezier(0.16, 1, 0.3, 1), filter 0.18s ease;
+}
+
+.btn-scanner-primary:hover {
+  filter: brightness(1.08);
+}
+
+/* Interactive forest glass card with subtle scale-arc texture & diagonal shed-skin hover shimmer */
+.forest-glass-card {
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.22s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.22s ease, box-shadow 0.22s ease;
+}
+
+.forest-glass-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.32;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='22' viewBox='0 0 36 22'%3E%3Cpath d='M0 22 Q18 4 36 22' fill='none' stroke='%2334d399' stroke-opacity='0.055' stroke-width='0.85'/%3E%3C/svg%3E");
+  background-size: 36px 22px;
+}
+
+.forest-glass-card::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -135%;
+  width: 75%;
+  height: 100%;
+  pointer-events: none;
+  background: linear-gradient(
+    112deg,
+    transparent 0%,
+    rgba(52, 211, 153, 0.04) 36%,
+    rgba(167, 243, 208, 0.12) 50%,
+    rgba(52, 211, 153, 0.04) 64%,
+    transparent 100%
+  );
+  transform: skewX(-18deg);
+  transition: left 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.forest-glass-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(52, 211, 153, 0.38);
+  box-shadow:
+    0 0 0 1px rgba(52, 211, 153, 0.18),
+    0 16px 34px rgba(0, 0, 0, 0.44),
+    0 0 22px rgba(16, 185, 129, 0.1);
+}
+
+.forest-glass-card:hover::after {
+  left: 145%;
+}
+
+/* Subtle iridescent brand shimmer on Snake Intelligence wordmark */
+@keyframes scaleShimmer {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.snake-shimmer {
+  background: linear-gradient(
+    105deg,
+    #ecfdf5 0%,
+    #6ee7b7 30%,
+    #a7f3d0 50%,
+    #34d399 74%,
+    #ecfdf5 100%
+  );
+  background-size: 240% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: scaleShimmer 8s ease-in-out infinite;
+}
+
+/* Animated dual slithering snake trail beneath the header */
+@keyframes slither {
+  from {
+    stroke-dashoffset: 0;
+  }
+  to {
+    stroke-dashoffset: -180;
+  }
+}
+
+@keyframes slitherReverse {
+  from {
+    stroke-dashoffset: 0;
+  }
+  to {
+    stroke-dashoffset: 180;
+  }
+}
+
+.snake-trail {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -3px;
+  width: 100%;
+  height: 10px;
+  pointer-events: none;
+  overflow: visible;
+}
+
+.snake-trail .st-a {
+  stroke: #34d399;
+  stroke-width: 1.35;
+  stroke-dasharray: 42 138;
+  opacity: 0.65;
+  filter: drop-shadow(0 0 5px rgba(52, 211, 153, 0.55));
+  animation: slither 5.6s linear infinite;
+}
+
+.snake-trail .st-b {
+  stroke: #f59e0b;
+  stroke-width: 1.05;
+  stroke-dasharray: 22 158;
+  opacity: 0.42;
+  filter: drop-shadow(0 0 3px rgba(245, 158, 11, 0.45));
+  animation: slitherReverse 7.8s linear infinite;
+}
+
+.emerald-glow {
+  box-shadow:
+    0 0 0 1px rgba(16, 185, 129, 0.26),
+    0 10px 28px rgba(16, 185, 129, 0.15);
+}
+
+.sos-glow {
+  box-shadow:
+    0 0 0 1px rgba(244, 63, 94, 0.4),
+    0 8px 26px rgba(225, 29, 72, 0.26);
+}
+
+/* Snake-scale wave loader animation (compositor-only: transform & opacity) */
+@keyframes scaleWave {
+  0%, 100% {
+    opacity: 0.28;
+    transform: translateY(0px) scale(0.9);
+  }
+  50% {
+    opacity: 1;
+    transform: translateY(-3px) scale(1.08);
+  }
+}
+
+.animate-scale-wave {
+  animation: scaleWave 1.25s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+/* Subtle viewfinder optical grid during photo preview & active analysis */
+.scanner-grid {
+  background-image:
+    linear-gradient(to right, rgba(52, 211, 153, 0.085) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(52, 211, 153, 0.085) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+/* Glowing scanner laser sweep active ONLY during real experimental photo processing */
+@keyframes laserSweep {
+  0% {
+    transform: translateY(0%);
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  50% {
+    transform: translateY(calc(100% - 3px));
+    opacity: 1;
+  }
+  90% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(0%);
+    opacity: 0;
+  }
+}
+
+.scanner-laser-track {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.scanner-laser {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 100%;
+  pointer-events: none;
+  will-change: transform, opacity;
+  animation: laserSweep 2.1s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
+}
+
+.scanner-laser::before {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(16, 185, 129, 0.55) 15%,
+    #34d399 50%,
+    rgba(16, 185, 129, 0.55) 85%,
+    transparent 100%
+  );
+  box-shadow:
+    0 0 14px 3px rgba(52, 211, 153, 0.72),
+    0 0 32px 8px rgba(16, 185, 129, 0.35);
+}
+
+/* Subtle view entrance transition */
+@keyframes panelEnter {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-panel-enter {
+  animation: panelEnter 0.24s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* Two-panel desktop species directory scroll containment */
+@media (min-width: 1024px) {
+  #species-cards-list {
+    position: sticky;
+    top: 8.25rem;
+    max-height: calc(100vh - 9.25rem);
+    overflow-y: auto;
+  }
+  #species-dossier-panel {
+    overflow: visible;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-scale-wave,
+  .scanner-laser,
+  .animate-panel-enter,
+  .snake-bg-slide,
+  .snake-shimmer,
+  .snake-trail .st-a,
+  .snake-trail .st-b {
+    animation: none !important;
+  }
+  .snake-shimmer {
+    background: none;
+    color: #ecfdf5;
+    -webkit-background-clip: border-box;
+    background-clip: border-box;
+  }
+  .forest-glass-card:hover {
+    transform: none;
+  }
+  .forest-glass-card::after {
+    display: none;
+  }
+  .animate-scale-wave {
+    opacity: 0.85;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Refined dark scrollbars for dossier lists */
+.forest-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.forest-scroll::-webkit-scrollbar-track {
+  background: rgba(7, 18, 12, 0.55);
+  border-radius: 999px;
+}
+
+.forest-scroll::-webkit-scrollbar-thumb {
+  background: rgba(52, 211, 153, 0.25);
+  border-radius: 999px;
+}
+
+.forest-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(52, 211, 153, 0.45);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+
+/* Two independently scrollable panes for the desktop Species master-detail view.
+   Mobile remains a normal stacked page with no nested scroll traps. */
+@media (min-width: 1024px) {
+  .species-pane-scroll {
+    height: min(76vh, 880px);
+    min-height: 540px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    overscroll-behavior: contain;
+    scrollbar-gutter: stable;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(52, 211, 153, 0.72) rgba(7, 18, 12, 0.72);
+    scroll-behavior: smooth;
+  }
+
+  .species-pane-scroll::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  .species-pane-scroll::-webkit-scrollbar-track {
+    background: rgba(7, 18, 12, 0.72);
+    border: 1px solid rgba(52, 211, 153, 0.12);
+    border-radius: 999px;
+  }
+
+  .species-pane-scroll::-webkit-scrollbar-thumb {
+    background: linear-gradient(
+      180deg,
+      rgba(110, 231, 183, 0.92),
+      rgba(16, 185, 129, 0.72)
+    );
+    border: 2px solid rgba(7, 18, 12, 0.72);
+    border-radius: 999px;
+    min-height: 48px;
+  }
+
+  .species-pane-scroll::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(
+      180deg,
+      rgba(167, 243, 208, 1),
+      rgba(52, 211, 153, 0.95)
+    );
+  }
+
+  .species-dossier-scroll {
+    padding-right: 8px;
+  }
+
+  .species-list-scroll {
+    padding-right: 8px;
+  }
+}
+
+@media (max-width: 1023px) {
+  .species-pane-scroll {
+    height: auto;
+    min-height: 0;
+    max-height: none;
+    overflow: visible;
+  }
+}

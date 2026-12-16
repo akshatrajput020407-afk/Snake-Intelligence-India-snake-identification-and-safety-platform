@@ -1,0 +1,32 @@
+# Dependencies & local caches
+node_modules/
+.npm/
+*.log
+
+# Preserved research archive & local runtime state (excluded from bundle)
+research-archive/
+public/assets/aistudio/
+dist/assets/aistudio/
+data/
+
+# Large non-runtime media, archives, and temporary files
+*.pdf
+*.zip
+*.tar
+*.tar.gz
+*.mp4
+*.mov
+*.webm
+*.avi
+*.tmp
+*.bak
+
+# Environment secrets & OS artifacts
+.env
+.env.local
+.env.*.local
+.DS_Store
+
+# Internal agent artifacts (excluded from deployment package)
+.aistudio/
+.git/

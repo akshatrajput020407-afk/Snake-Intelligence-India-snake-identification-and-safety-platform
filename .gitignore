@@ -1,0 +1,25 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Preserved research files, internal artifacts, and non-runtime reference assets
+.aistudio/
+research-archive/
+public/assets/aistudio/
+dist/assets/aistudio/
+data/
+*.pdf
+*.zip
+*.tar
+*.tar.gz
+*.mp4
+*.mov
+*.webm
+*.avi
+*.tmp
+*.bak

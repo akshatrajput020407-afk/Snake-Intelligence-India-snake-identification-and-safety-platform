@@ -1,0 +1,1671 @@
+{
+  "datasetMetadata": {
+    "datasetName": "Snakes of India — Field Guide Part 2 Segment 5 (PDF Pages 181–200) Research Dataset",
+    "segmentId": "PART2_PDF_181-200",
+    "sourceBook": {
+      "title": "Snakes of India: The Field Guide",
+      "authors": [
+        "Romulus Whitaker",
+        "Ashok Captain"
+      ],
+      "publisher": "Draco Books",
+      "editionNote": "First published 2004 (copyright 2007 reprint)",
+      "isbn": "81 901873 0 9"
+    },
+    "partCovered": "Part 2, Segment 5 of 5 (Original PDF pages 181–200; printed book pages 163–182)",
+    "sourceAttachment": {
+      "fileName": "Part2_181-200_e7b8dae1.pdf",
+      "filePageCount": 20,
+      "originalPdfPageRange": "181-200",
+      "printedPageRange": "163-182",
+      "status": "PROCESSED_COMPLETE"
+    },
+    "pageMappingRule": "originalPdfPage = printedPage + 18 (verified on all 20 pages: printed pp. 163–182 = original PDF pp. 181–200)",
+    "verificationStatus": "SOURCE_EXTRACTED",
+    "reviewStatus": {
+      "taxonomyReview": "PENDING",
+      "expertReview": "PENDING"
+    },
+    "safetyPolicy": "SOURCE_EXTRACTED book note only. Never judge whether a snake is safe or non-venomous from appearance alone; maintain a safe distance and consult a qualified local herpetologist or medical authority.",
+    "checklistPolicy": "Original Part 1 checklist (printed pp. 17–32 / PDF pp. 35–50) is NOT repeated in this file. Family, checklist number, author citation, and Smith (1943) names are cross-referenced with explicit printed and PDF page citations.",
+    "recordCounts": {
+      "detailedSpeciesRecords": 6,
+      "completeWithinSegmentSpeciesRecords": 5,
+      "outgoingBoundaryTextOnlyPlatesPendingNextSegment": 1,
+      "embeddedSubspeciesNotes": 2,
+      "crossSegmentContinuationsIncomingTotalPages": 5,
+      "crossSegmentContinuationTextUpdates": 1,
+      "crossSegmentContinuationPhotoPlates": 4,
+      "regionalNamesExplicitlyDocumented": 0
+    },
+    "overlapAndContinuationAudit": {
+      "comparedAgainstFiles": [
+        "Field_Guide_Part1.json",
+        "Field_Guide_Part2_101-120.json",
+        "Field_Guide_Part2_121-140.json",
+        "Field_Guide_Part2_141-160.json",
+        "Field_Guide_Part2_161-180.json"
+      ],
+      "part1SpeciesCount": 17,
+      "part2Segment1SpeciesCount": 7,
+      "part2Segment2SpeciesCount": 10,
+      "part2Segment3SpeciesCount": 7,
+      "part2Segment4SpeciesCount": 7,
+      "existingFieldGuideTotalBeforeSegment5": 48,
+      "existingEmbeddedSubspeciesBeforeSegment5": 3,
+      "existingStarterRecordsChecked": 10,
+      "duplicateSpeciesAccountsAgainstPart1": 0,
+      "duplicateSpeciesAccountsAgainstPart2_101_120": 0,
+      "duplicateSpeciesAccountsAgainstPart2_121_140": 0,
+      "duplicateSpeciesAccountsAgainstPart2_141_160": 0,
+      "duplicateSpeciesAccountsAgainstPart2_161_180": 0,
+      "duplicateSubspeciesNotesAgainstExisting": 0,
+      "starterScientificNameOverlaps": 0,
+      "crossSegmentContinuations": [
+        {
+          "previousSegmentFile": "Field_Guide_Part2_161-180.json",
+          "existingRecordId": "FG-P2-SP-031",
+          "commonName": "Russell's Kukri Snake",
+          "scientificName": "Oligodon taeniolatus",
+          "previousSegmentTextPrintedPage": 162,
+          "previousSegmentTextPdfPage": 180,
+          "thisSegmentPlatePrintedPage": 163,
+          "thisSegmentPlatePdfPage": 181,
+          "filePageNumber": 1,
+          "plateCaption": "ADULT - Marunji village, Pune district, Maharashtra, India",
+          "photoCredit": "SHOMEN MUKHERJEE",
+          "printedPlateHeader": "Russell's Kukri Snake | Oligodon taeniolatus | NON VENOMOUS, UNCOMMON | At hatching 75-120mm (3-5in); Adults 300mm (12in); Maximum 590mm (23in)",
+          "handlingNote": "Continuation photo plate 1 of 4 for FG-P2-SP-031 (primary text on printed p. 162 / PDF p. 180 in Field_Guide_Part2_161-180.json). Linked onto FG-P2-SP-031 without creating a duplicate species record."
+        },
+        {
+          "previousSegmentFile": "Field_Guide_Part2_161-180.json",
+          "existingRecordId": "FG-P2-SP-031",
+          "commonName": "Russell's Kukri Snake",
+          "scientificName": "Oligodon taeniolatus",
+          "previousSegmentTextPrintedPage": 162,
+          "previousSegmentTextPdfPage": 180,
+          "thisSegmentContinuationTextPrintedPage": 164,
+          "thisSegmentContinuationTextPdfPage": 182,
+          "filePageNumber": 2,
+          "printedHeader": "Russell's Kukri Snake | Oligodon taeniolatus | NON VENOMOUS, UNCOMMON | At hatching 75-120mm (3-5in); Adults 300mm (12in); Maximum 590mm (23in)",
+          "continuationSections": [
+            "Distribution",
+            "Look-alikes"
+          ],
+          "handlingNote": "Continuation text page for FG-P2-SP-031 supplying Distribution and Look-alikes (previously NOT DOCUMENTED in Field_Guide_Part2_161-180.json). Merged cleanly into existing FG-P2-SP-031 via continuationTextUpdates without duplicating species identity."
+        },
+        {
+          "previousSegmentFile": "Field_Guide_Part2_161-180.json",
+          "existingRecordId": "FG-P2-SP-031",
+          "commonName": "Russell's Kukri Snake",
+          "scientificName": "Oligodon taeniolatus",
+          "previousSegmentTextPrintedPage": 162,
+          "previousSegmentTextPdfPage": 180,
+          "thisSegmentPlatePrintedPage": 165,
+          "thisSegmentPlatePdfPage": 183,
+          "filePageNumber": 3,
+          "plateCaption": "ADULT - Pune district, Maharashtra, India",
+          "photoCredit": "AC",
+          "printedPlateHeader": "Russell's Kukri Snake | Oligodon taeniolatus | NON VENOMOUS, UNCOMMON | At hatching 75-120mm (3-5in); Adults 300mm (12in); Maximum 590mm (23in)",
+          "handlingNote": "Continuation photo plate 2 of 4 for FG-P2-SP-031. Linked onto FG-P2-SP-031 without creating a duplicate species record."
+        },
+        {
+          "previousSegmentFile": "Field_Guide_Part2_161-180.json",
+          "existingRecordId": "FG-P2-SP-031",
+          "commonName": "Russell's Kukri Snake",
+          "scientificName": "Oligodon taeniolatus",
+          "previousSegmentTextPrintedPage": 162,
+          "previousSegmentTextPdfPage": 180,
+          "thisSegmentPlatePrintedPage": 166,
+          "thisSegmentPlatePdfPage": 184,
+          "filePageNumber": 4,
+          "plateCaption": "ADULTS - Maharashtra, India, except bottom: Shendurni WLS, Thiruvananthapuram, Kerala, India",
+          "photoCredit": "All AC except bottom: KRUSHNAMEGH KUNTE",
+          "printedPlateHeader": "Russell's Kukri Snake | Oligodon taeniolatus | NON VENOMOUS, UNCOMMON | At hatching 75-120mm (3-5in); Adults 300mm (12in); Maximum 590mm (23in)",
+          "handlingNote": "Continuation photo plate 3 of 4 for FG-P2-SP-031. Linked onto FG-P2-SP-031 without creating a duplicate species record."
+        },
+        {
+          "previousSegmentFile": "Field_Guide_Part2_161-180.json",
+          "existingRecordId": "FG-P2-SP-031",
+          "commonName": "Russell's Kukri Snake",
+          "scientificName": "Oligodon taeniolatus",
+          "previousSegmentTextPrintedPage": 162,
+          "previousSegmentTextPdfPage": 180,
+          "thisSegmentPlatePrintedPage": 167,
+          "thisSegmentPlatePdfPage": 185,
+          "filePageNumber": 5,
+          "plateCaption": "ADULTS - Maharashtra, India",
+          "photoCredit": "AC",
+          "printedPlateHeader": "Russell's Kukri Snake | Oligodon taeniolatus | NON VENOMOUS, UNCOMMON | At hatching 75-120mm (3-5in); Adults 300mm (12in); Maximum 590mm (23in)",
+          "handlingNote": "Continuation photo plate 4 of 4 for FG-P2-SP-031. Linked onto FG-P2-SP-031 without creating a duplicate species record."
+        }
+      ],
+      "outgoingBoundaryNotes": [
+        {
+          "recordId": "FG-P2-SP-037",
+          "commonName": "Large-eyed Bronzeback Tree Snake",
+          "scientificName": "Dendrelaphis grandoculis",
+          "textPrintedPage": 182,
+          "textPdfPage": 200,
+          "expectedContinuationStartPrintedPage": 183,
+          "expectedContinuationStartPdfPage": 201,
+          "nextSegmentFile": "Next Part 2 PDF batch (PDF p. 201+ / Printed p. 183+)",
+          "note": "Complete primary species text account (header, Maximum length, Description, Scalation/Dentition, Natural History/Behavior, Distribution, and Look-alikes) is present on printed p. 182 / PDF p. 200 (final page of Part2_181-200_e7b8dae1.pdf). Accompanying photo plate(s) spill over onto printed p. 183+ / PDF p. 201+ in the next batch."
+        }
+      ],
+      "ocrAuditNotes": [
+        "All 20/20 pages of Part2_181-200_e7b8dae1.pdf were visually verified directly against rendered page images.",
+        "Vertical photo-plate sidebars, headers, and captions across all 12 photo plate pages had rotated/garbled embedded OCR text and were transcribed directly from rendered page images.",
+        "Printed p. 164 / PDF p. 182 (FG-P2-SP-031 continuation): embedded OCR misread '(3-5in)' as '(3-Sin)', '(12in)' as '(121n)', and injected map noise ('_~»,').",
+        "Printed p. 168 / PDF p. 186 (FG-P2-SP-032): embedded OCR misread 'Λ shaped' as 'A shaped' / '(Ashaped', garbled '3rd and 4th' as '3\" and 4\"', misread comma after '201' as period, injected apostrophe in 'often'', misread semicolon as colon after 'eggs:', and injected map noise ('»,'). Note also a printed book wording discrepancy between p. 168 text ('At hatching 80mm (3in)') and p. 169 plate sidebar ('At birth 80mm (3in)').",
+        "Printed p. 170 / PDF p. 188 (FG-P2-SP-033): embedded OCR broke the hyphen in 'cross-lines', garbled '3rd and 4th' as '3\" and 4\"', injected map noise ('ae'), and left a trailing comma after '(Wynad to Thiruvananthapuram),'.",
+        "Printed p. 172 / PDF p. 190 (FG-P2-SP-034): embedded OCR misread 'Λ shaped' as 'A shaped' (twice), garbled '3rd and 4th' as '3 and 4\"', injected map noise around Distribution, and dropped printed page number '172'.",
+        "Printed pp. 174 & 176 / PDF pp. 192 & 194 (FG-P2-SP-035): embedded OCR misread '(8-12in)' as '(8-1 2in)', '(35-47in)' as '(35-471n)', '(56in)' as '(S6in)', garbled '4th just touching; 5th and 6th' as '4 just touching; 5\" and 6\"', misread '1 pre-' as '| pre-', 'Form 1.' as 'Form |.', and dropped printed page number '176' as 'KS)'.",
+        "Printed pp. 178 & 180 / PDF pp. 196 & 198 (FG-P2-SP-036): embedded OCR corrupted hyphens in 'wire-like' and 'green-yellow-bronze', injected map noise ('ie', 'a'), and misread photo credit 'SAMEER GHODKE' on p. 180 as 'SAMEER GHODKI'.",
+        "Printed p. 182 / PDF p. 200 (FG-P2-SP-037): embedded OCR merged 'Dendrelaphis grandoculis' as 'Dendrelaphisgrandoculis', garbled '4th just touching; 5th and 6th' as '4\" just touching; 5\" and 6\"', misread commas as periods in 'Notched.' and 'Hills.', and injected map noise. Book itself prints 'paired:.' after subcaudals 117-124."
+      ],
+      "auditNote": "All 20/20 pages of Part2_181-200_e7b8dae1.pdf were visually verified page by page. Zero duplicate species accounts exist against Part 1 (17 accounts), Part 2 Segments 1–4 (31 accounts), the 3 existing embedded subspecies notes, or the 10 starter records. Printed pp. 163–167 / PDF pp. 181–185 continue existing species FG-P2-SP-031 (Russell's Kukri Snake, Oligodon taeniolatus: 1 continuation text page on p. 164 supplying Distribution & Look-alikes + 4 continuation photo plates on pp. 163, 165, 166, 167) and are linked/merged onto FG-P2-SP-031 without creating a duplicate species record. Six new species accounts (FG-P2-SP-032 through FG-P2-SP-037) and two separately identified embedded subspecies notes inside FG-P2-SP-035 (FG-P2-SUBSP-003 Dendrelaphis pictus pictus and FG-P2-SUBSP-004 Dendrelaphis pictus andamanensis) were extracted. No regional vernacular names are explicitly stated on printed pp. 163–182."
+    },
+    "pageByPageCoverage": [
+      {
+        "filePage": 1,
+        "originalPdfPage": 181,
+        "printedPage": 163,
+        "contentType": "PHOTO_PLATE_SEGMENT4_CONTINUATION",
+        "species": "Russell's Kukri Snake (Oligodon taeniolatus)",
+        "recordRef": "FG-P2-SP-031"
+      },
+      {
+        "filePage": 2,
+        "originalPdfPage": 182,
+        "printedPage": 164,
+        "contentType": "SPECIES_ACCOUNT_TEXT_SEGMENT4_CONTINUATION",
+        "species": "Russell's Kukri Snake (Oligodon taeniolatus)",
+        "recordRef": "FG-P2-SP-031"
+      },
+      {
+        "filePage": 3,
+        "originalPdfPage": 183,
+        "printedPage": 165,
+        "contentType": "PHOTO_PLATE_SEGMENT4_CONTINUATION",
+        "species": "Russell's Kukri Snake (Oligodon taeniolatus)",
+        "recordRef": "FG-P2-SP-031"
+      },
+      {
+        "filePage": 4,
+        "originalPdfPage": 184,
+        "printedPage": 166,
+        "contentType": "PHOTO_PLATE_SEGMENT4_CONTINUATION",
+        "species": "Russell's Kukri Snake (Oligodon taeniolatus)",
+        "recordRef": "FG-P2-SP-031"
+      },
+      {
+        "filePage": 5,
+        "originalPdfPage": 185,
+        "printedPage": 167,
+        "contentType": "PHOTO_PLATE_SEGMENT4_CONTINUATION",
+        "species": "Russell's Kukri Snake (Oligodon taeniolatus)",
+        "recordRef": "FG-P2-SP-031"
+      },
+      {
+        "filePage": 6,
+        "originalPdfPage": 186,
+        "printedPage": 168,
+        "contentType": "SPECIES_ACCOUNT_TEXT",
+        "species": "Common Kukri Snake (Oligodon arnensis)",
+        "recordRef": "FG-P2-SP-032"
+      },
+      {
+        "filePage": 7,
+        "originalPdfPage": 187,
+        "printedPage": 169,
+        "contentType": "PHOTO_PLATE",
+        "species": "Common Kukri Snake (Oligodon arnensis)",
+        "recordRef": "FG-P2-SP-032"
+      },
+      {
+        "filePage": 8,
+        "originalPdfPage": 188,
+        "printedPage": 170,
+        "contentType": "SPECIES_ACCOUNT_TEXT",
+        "species": "Western Kukri Snake (Oligodon affinis)",
+        "recordRef": "FG-P2-SP-033"
+      },
+      {
+        "filePage": 9,
+        "originalPdfPage": 189,
+        "printedPage": 171,
+        "contentType": "PHOTO_PLATE",
+        "species": "Western Kukri Snake (Oligodon affinis)",
+        "recordRef": "FG-P2-SP-033"
+      },
+      {
+        "filePage": 10,
+        "originalPdfPage": 190,
+        "printedPage": 172,
+        "contentType": "SPECIES_ACCOUNT_TEXT",
+        "species": "Nikhil's Kukri Snake (Oligodon nikhili)",
+        "recordRef": "FG-P2-SP-034"
+      },
+      {
+        "filePage": 11,
+        "originalPdfPage": 191,
+        "printedPage": 173,
+        "contentType": "PHOTO_PLATE",
+        "species": "Nikhil's Kukri Snake (Oligodon nikhili)",
+        "recordRef": "FG-P2-SP-034"
+      },
+      {
+        "filePage": 12,
+        "originalPdfPage": 192,
+        "printedPage": 174,
+        "contentType": "SPECIES_ACCOUNT_TEXT",
+        "species": "Painted Bronzeback Tree Snake (Dendrelaphis pictus)",
+        "recordRef": "FG-P2-SP-035"
+      },
+      {
+        "filePage": 13,
+        "originalPdfPage": 193,
+        "printedPage": 175,
+        "contentType": "PHOTO_PLATE",
+        "species": "Painted Bronzeback Tree Snake (Dendrelaphis pictus pictus)",
+        "recordRef": "FG-P2-SP-035"
+      },
+      {
+        "filePage": 14,
+        "originalPdfPage": 194,
+        "printedPage": 176,
+        "contentType": "SPECIES_ACCOUNT_TEXT_CONTINUATION",
+        "species": "Painted Bronzeback Tree Snake (Dendrelaphis pictus)",
+        "recordRef": "FG-P2-SP-035"
+      },
+      {
+        "filePage": 15,
+        "originalPdfPage": 195,
+        "printedPage": 177,
+        "contentType": "PHOTO_PLATE",
+        "species": "Andaman Painted Bronzeback Tree Snake (Dendrelaphis pictus andamanensis)",
+        "recordRef": "FG-P2-SP-035"
+      },
+      {
+        "filePage": 16,
+        "originalPdfPage": 196,
+        "printedPage": 178,
+        "contentType": "SPECIES_ACCOUNT_TEXT",
+        "species": "Green Bronzeback Tree Snake (Dendrelaphis cyanochloris)",
+        "recordRef": "FG-P2-SP-036"
+      },
+      {
+        "filePage": 17,
+        "originalPdfPage": 197,
+        "printedPage": 179,
+        "contentType": "PHOTO_PLATE",
+        "species": "Green Bronzeback Tree Snake (Dendrelaphis cyanochloris)",
+        "recordRef": "FG-P2-SP-036"
+      },
+      {
+        "filePage": 18,
+        "originalPdfPage": 198,
+        "printedPage": 180,
+        "contentType": "PHOTO_PLATE",
+        "species": "Green Bronzeback Tree Snake (Dendrelaphis cyanochloris)",
+        "recordRef": "FG-P2-SP-036"
+      },
+      {
+        "filePage": 19,
+        "originalPdfPage": 199,
+        "printedPage": 181,
+        "contentType": "PHOTO_PLATE",
+        "species": "Green Bronzeback Tree Snake (Dendrelaphis cyanochloris)",
+        "recordRef": "FG-P2-SP-036"
+      },
+      {
+        "filePage": 20,
+        "originalPdfPage": 200,
+        "printedPage": 182,
+        "contentType": "SPECIES_ACCOUNT_TEXT_PARTIAL_PLATES_NEXT_SEGMENT",
+        "species": "Large-eyed Bronzeback Tree Snake (Dendrelaphis grandoculis)",
+        "recordRef": "FG-P2-SP-037"
+      }
+    ]
+  },
+  "continuationTextUpdates": [
+    {
+      "targetRecordId": "FG-P2-SP-031",
+      "commonName": "Russell's Kukri Snake",
+      "scientificName": "Oligodon taeniolatus",
+      "previousSegmentFile": "Field_Guide_Part2_161-180.json",
+      "previousSegmentTextPrintedPage": 162,
+      "previousSegmentTextPdfPage": 180,
+      "continuationPrintedPage": 164,
+      "continuationPdfPage": 182,
+      "bookTitle": "Snakes of India: The Field Guide",
+      "sourceAttachment": "Part2_181-200_e7b8dae1.pdf",
+      "geographicalDistribution": {
+        "value": "India: hills and plains of peninsular and northern India; western Himalayas (Garhwal district). Also Pakistan, Bangladesh and Sri Lanka.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 164,
+        "pdfPage": 182,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "lookAlikesMentionedInBook": {
+        "value": "Other kukri snakes. Saw-scaled Viper. Common Cat Snake. Slender Racer.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 164,
+        "pdfPage": 182,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "additionalReferences": [
+        {
+          "note": "Continuation text page (Distribution & Look-alikes) from Field_Guide_Part2_181-200.json",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 164,
+          "pdfPage": 182,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        },
+        {
+          "note": "Photo plate caption: ADULT - Marunji village, Pune district, Maharashtra, India (Photo credit: SHOMEN MUKHERJEE)",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 163,
+          "pdfPage": 181,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        },
+        {
+          "note": "Photo plate caption: ADULT - Pune district, Maharashtra, India (Photo credit: AC)",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 165,
+          "pdfPage": 183,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        },
+        {
+          "note": "Photo plate caption: ADULTS - Maharashtra, India, except bottom: Shendurni WLS, Thiruvananthapuram, Kerala, India (Photo credit: All AC except bottom: KRUSHNAMEGH KUNTE)",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 166,
+          "pdfPage": 184,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        },
+        {
+          "note": "Photo plate caption: ADULTS - Maharashtra, India (Photo credit: AC)",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 167,
+          "pdfPage": 185,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        }
+      ],
+      "verificationStatus": "SOURCE_EXTRACTED",
+      "reviewStatus": {
+        "taxonomyReview": "PENDING",
+        "expertReview": "PENDING"
+      }
+    }
+  ],
+  "speciesRecords": [
+    {
+      "recordId": "FG-P2-SP-032",
+      "checklistNumber": 107,
+      "checklistReference": {
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 23,
+        "pdfPage": 41,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "accountReference": {
+        "bookTitle": "Snakes of India: The Field Guide",
+        "sourceAttachment": "Part2_181-200_e7b8dae1.pdf",
+        "printedPage": 168,
+        "pdfPage": 186,
+        "platePrintedPages": [
+          169
+        ],
+        "platePdfPages": [
+          187
+        ],
+        "additionalReferences": [
+          {
+            "note": "Photo plate caption: Main picture: ADULT - Tamil Nadu, India • Inset top: JUVENILE - Pune, Maharashtra, India • Inset bottom: ADULT - Pune, Maharashtra, India (Photo credit: Main picture: RW • Insets: AC)",
+            "bookTitle": "Snakes of India: The Field Guide",
+            "printedPage": 169,
+            "pdfPage": 187,
+            "verificationStatus": "SOURCE_EXTRACTED"
+          }
+        ],
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "verificationStatus": "SOURCE_EXTRACTED",
+      "reviewStatus": {
+        "taxonomyReview": "PENDING",
+        "expertReview": "PENDING"
+      },
+      "safetyDisclaimer": "SOURCE_EXTRACTED book note only. Never judge whether a snake is safe or non-venomous from appearance alone; maintain a safe distance and consult a qualified local herpetologist or medical authority.",
+      "commonName": {
+        "value": "Common Kukri Snake",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 168,
+        "pdfPage": 186,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "scientificName": {
+        "value": "Oligodon arnensis",
+        "checklistNameWithAuthority": "Oligodon arnensis (Shaw, 1802)",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 168,
+        "pdfPage": 186,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "smith1943Name": {
+        "value": "Oligodon arnensis",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 23,
+        "pdfPage": 41,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "family": {
+        "value": "Colubridae",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 23,
+        "pdfPage": 41,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "bookVenomAndRarityTag": {
+        "value": "NON VENOMOUS, COMMON",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 168,
+        "pdfPage": 186,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "appearanceAndColour": {
+        "value": "Scales smooth. Head slightly or not broader than neck, with typical Λ shaped marks seen on most kukri snakes; eye has round pupil. Short tail has pointed tip. Single scale at tip of snout (rostral) extends well onto upper surface of head. Brown back with 10-20 distinct black or dark brown bands and three Λ shaped marks of same color on head. Belly glossy white.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 168,
+        "pdfPage": 186,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "bodyPatterns": {
+        "value": "Brown back with 10-20 distinct black or dark brown bands (width of body cross-bands variable) and three Λ shaped marks of same color on head; glossy white belly.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 168,
+        "pdfPage": 186,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "length": {
+        "hatchlingOrBirth": {
+          "value": "At hatching 80mm (3in)",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 168,
+          "pdfPage": 186,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        },
+        "adult": {
+          "value": "Adults 350mm (14in)",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 168,
+          "pdfPage": 186,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        },
+        "maximum": {
+          "value": "Maximum 700mm (28in)",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 168,
+          "pdfPage": 186,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        }
+      },
+      "scalation": {
+        "value": "Scalation (after Wagner): Scales in 17 : 17 : 15 rows, smooth. Ventrals: males 161-199, females 166-201, angulate laterally; anal usually divided; subcaudals 41-59, paired. Loreal often united with prefrontal (hence absent); supralabials 7 (3rd and 4th touching eye), rarely 6 or 8; anterior temporal 1.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 168,
+        "pdfPage": 186,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "habitat": {
+        "value": "Found in termite mounds, caves, crevices, tree holes and old houses.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 168,
+        "pdfPage": 186,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "geographicalDistribution": {
+        "value": "Throughout India (except the Andaman & Nicobar Islands and possibly the extreme Northeast). Also Pakistan, Nepal, Bangladesh, Sri Lanka.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 168,
+        "pdfPage": 186,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "activityAndBehaviour": {
+        "value": "Nocturnal and crepuscular. Found in termite mounds, caves, crevices, tree holes and old houses. Has sharp, flattened, curved teeth useful for slicing reptile eggs. Lays 3-9 eggs at a time; young seen in Maharashtra March-June; Chennai in September. Generally quite docile.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 168,
+        "pdfPage": 186,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "food": {
+        "value": "Has sharp, flattened, curved teeth useful for slicing reptile eggs. Young feed on insects and their larvae, spiders and gecko eggs; adults eat reptile eggs, geckos, skinks and small mice.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 168,
+        "pdfPage": 186,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "distinguishingCharacteristics": {
+        "value": "Smooth scales in 17 : 17 : 15 rows; enlarged rostral extending well onto upper surface of head; brown back with 10-20 distinct black or dark brown cross-bands of variable width and three Λ shaped head marks; glossy white belly; short pointed tail; sharp flattened curved teeth for slicing reptile eggs; ventrals angulate laterally (males 161-199, females 166-201); anal usually divided; 41-59 paired subcaudals; loreal often united with prefrontal (absent); 7 (rarely 6 or 8) supralabials (3rd and 4th touching eye); 1 anterior temporal. Distinguished from Banded Krait, which has body triangular in cross-section, enlarged hexagonal scales along midback and distinctly rounded tail tip.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 168,
+        "pdfPage": 186,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "lookAlikesMentionedInBook": {
+        "value": "Other kukris. Banded Krait.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 168,
+        "pdfPage": 186,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "generalResemblanceOrConfusion": {
+        "value": "Often mistaken for the Banded Krait (which has body – triangular in cross-section, enlarged hexagonal scales along the midback and distinctly rounded tail tip).",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 168,
+        "pdfPage": 186,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "independentSourceNotes": [
+        {
+          "citedSource": "Wagner",
+          "note": "Scalation heading explicitly attributed as 'Scalation (after Wagner)'.",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 168,
+          "pdfPage": 186,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        }
+      ],
+      "uncertaintyFlags": [
+        "bookTextPlateDiscrepancy: Printed p. 168 header reads 'At hatching 80mm (3in)' (consistent with 'Lays 3-9 eggs at a time'), whereas printed p. 169 plate sidebar prints 'At birth 80mm (3in)'. Preserved p. 168 wording here and flagged for reference.",
+        "distributionUncertainty: Book notes 'possibly the extreme Northeast' as an exclusion needing confirmation."
+      ],
+      "missingFieldsNotDocumented": [
+        "regionalNames",
+        "conservationStatusIUCNOrWPA"
+      ]
+    },
+    {
+      "recordId": "FG-P2-SP-033",
+      "checklistNumber": 111,
+      "checklistReference": {
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 23,
+        "pdfPage": 41,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "accountReference": {
+        "bookTitle": "Snakes of India: The Field Guide",
+        "sourceAttachment": "Part2_181-200_e7b8dae1.pdf",
+        "printedPage": 170,
+        "pdfPage": 188,
+        "platePrintedPages": [
+          171
+        ],
+        "platePdfPages": [
+          189
+        ],
+        "additionalReferences": [
+          {
+            "note": "Photo plate caption: ADULT - Valparai, Tamil Nadu, India (Photo credit: S.U. SARAVANAKUMAR)",
+            "bookTitle": "Snakes of India: The Field Guide",
+            "printedPage": 171,
+            "pdfPage": 189,
+            "verificationStatus": "SOURCE_EXTRACTED"
+          }
+        ],
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "verificationStatus": "SOURCE_EXTRACTED",
+      "reviewStatus": {
+        "taxonomyReview": "PENDING",
+        "expertReview": "PENDING"
+      },
+      "safetyDisclaimer": "SOURCE_EXTRACTED book note only. Never judge whether a snake is safe or non-venomous from appearance alone; maintain a safe distance and consult a qualified local herpetologist or medical authority.",
+      "commonName": {
+        "value": "Western Kukri Snake",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 170,
+        "pdfPage": 188,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "scientificName": {
+        "value": "Oligodon affinis",
+        "checklistNameWithAuthority": "Oligodon affinis Günther, 1862",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 170,
+        "pdfPage": 188,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "smith1943Name": {
+        "value": "Oligodon affinis",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 23,
+        "pdfPage": 41,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "family": {
+        "value": "Colubridae",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 23,
+        "pdfPage": 41,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "bookVenomAndRarityTag": {
+        "value": "NON VENOMOUS, UNCOMMON",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 170,
+        "pdfPage": 188,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "appearanceAndColour": {
+        "value": "Scales smooth. Head slightly or not broader than neck; eye has round pupil. Short tail has sharply pointed tip. Single scale at tip of snout (rostral) extends well onto upper surface of head. Pale grayish-brown back with darker brown, broken cross-lines, most of which have light margins. Upper surface of head has a black, scalloped or bird silhouette-like marking. Underside pale yellow or white with rectangular black marks; the two colors almost equally distributed.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 170,
+        "pdfPage": 188,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "bodyPatterns": {
+        "value": "Pale grayish-brown back with darker brown, broken cross-lines (most with light margins); black scalloped or bird silhouette-like marking on upper surface of head; pale yellow or white underside with rectangular black marks in almost equal distribution.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 170,
+        "pdfPage": 188,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "length": {
+        "hatchlingOrBirth": {
+          "value": "NOT DOCUMENTED",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 170,
+          "pdfPage": 188,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        },
+        "adult": {
+          "value": "NOT DOCUMENTED",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 170,
+          "pdfPage": 188,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        },
+        "maximum": {
+          "value": "Maximum 340 mm (13in)",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 170,
+          "pdfPage": 188,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        }
+      },
+      "scalation": {
+        "value": "Scalation (after Wagner): Scales in 17 rows at midbody, smooth. Ventrals: males 128-133, females 130-145, not angulate laterally; anal 2; subcaudals: males 31-36, females 23-30, paired. Supralabials 7 (3rd and 4th touching eye); loreal absent; anterior temporal 1.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 170,
+        "pdfPage": 188,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "habitat": {
+        "value": "One was found in an evergreen forest 50 km from Thiruvananthapuram (Arippa) in January. (Western Ghats, south of the Goa Gap).",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 170,
+        "pdfPage": 188,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "geographicalDistribution": {
+        "value": "Endemic to India. Western Ghats, south of the Goa Gap (Wynad to Thiruvananthapuram).",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 170,
+        "pdfPage": 188,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "activityAndBehaviour": {
+        "value": "Poorly known. Nocturnal, like other kukris. One was found in an evergreen forest 50 km from Thiruvananthapuram (Arippa) in January. On handling, may poke with tail tip and bite.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 170,
+        "pdfPage": 188,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "food": {
+        "value": "Probably feeds on reptile eggs, geckos, skinks and small mice.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 170,
+        "pdfPage": 188,
+        "uncertaintyFlag": true,
+        "reviewNote": "Book explicitly qualifies diet as probable ('Probably feeds on...').",
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "distinguishingCharacteristics": {
+        "value": "Smooth scales in 17 rows at midbody; enlarged rostral extending well onto upper head; pale grayish-brown back with darker brown broken cross-lines (mostly light-margined); black scalloped or bird silhouette-like marking on top of head; underside pale yellow or white with rectangular black marks almost equally distributed; short sharply pointed tail; ventrals not angulate laterally (males 128-133, females 130-145); anal 2; paired subcaudals (males 31-36, females 23-30); 7 supralabials (3rd and 4th touching eye); loreal absent; 1 anterior temporal. Endemic to India (Western Ghats south of Goa Gap).",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 170,
+        "pdfPage": 188,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "lookAlikesMentionedInBook": {
+        "value": "Other kukri snakes. Hump-nosed Pit Viper.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 170,
+        "pdfPage": 188,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "generalResemblanceOrConfusion": {
+        "value": "NOT DOCUMENTED",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 170,
+        "pdfPage": 188,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "independentSourceNotes": [
+        {
+          "citedSource": "Wagner",
+          "note": "Scalation heading explicitly attributed as 'Scalation (after Wagner)'.",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 170,
+          "pdfPage": 188,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        }
+      ],
+      "uncertaintyFlags": [
+        "naturalHistoryIncomplete: Book states 'Poorly known' and qualifies diet as 'Probably feeds on reptile eggs, geckos, skinks and small mice.'"
+      ],
+      "missingFieldsNotDocumented": [
+        "lengthHatchlingOrBirth",
+        "lengthAdult",
+        "reproductionAndLifecycle",
+        "generalResemblanceOrConfusion",
+        "regionalNames",
+        "conservationStatusIUCNOrWPA (only 'Endemic to India' and 'UNCOMMON' printed)"
+      ]
+    },
+    {
+      "recordId": "FG-P2-SP-034",
+      "checklistNumber": 116,
+      "checklistReference": {
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 23,
+        "pdfPage": 41,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "accountReference": {
+        "bookTitle": "Snakes of India: The Field Guide",
+        "sourceAttachment": "Part2_181-200_e7b8dae1.pdf",
+        "printedPage": 172,
+        "pdfPage": 190,
+        "platePrintedPages": [
+          173
+        ],
+        "platePdfPages": [
+          191
+        ],
+        "additionalReferences": [
+          {
+            "note": "Photo plate caption: ADULT - Tiger Shola, Palni Hills, Tamil Nadu, India (Photo credit: RW)",
+            "bookTitle": "Snakes of India: The Field Guide",
+            "printedPage": 173,
+            "pdfPage": 191,
+            "verificationStatus": "SOURCE_EXTRACTED"
+          }
+        ],
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "verificationStatus": "SOURCE_EXTRACTED",
+      "reviewStatus": {
+        "taxonomyReview": "PENDING",
+        "expertReview": "PENDING"
+      },
+      "safetyDisclaimer": "SOURCE_EXTRACTED book note only. Never judge whether a snake is safe or non-venomous from appearance alone; maintain a safe distance and consult a qualified local herpetologist or medical authority.",
+      "commonName": {
+        "value": "Nikhil's Kukri Snake",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 172,
+        "pdfPage": 190,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "scientificName": {
+        "value": "Oligodon nikhili",
+        "checklistNameWithAuthority": "Oligodon nikhili Whitaker & Dattatri, 1982",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 172,
+        "pdfPage": 190,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "smith1943Name": {
+        "value": null,
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 23,
+        "pdfPage": 41,
+        "note": "Species described in 1982 (after Smith 1943); no Smith (1943) name listed on checklist p. 23.",
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "family": {
+        "value": "Colubridae",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 23,
+        "pdfPage": 41,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "bookVenomAndRarityTag": {
+        "value": "NON VENOMOUS, RARE",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 172,
+        "pdfPage": 190,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "appearanceAndColour": {
+        "value": "Scales smooth. Head slightly or not broader than neck, with typical Λ shaped marks seen on most kukri snakes; eye has round pupil. Short tail has sharply pointed tip. Light brown back with four chocolate brown stripes; upper pair most distinct and runs from the two Λ shaped head markings to tail-tip. Outer two stripes begin slightly further back, are partly broken up and end at base of tail (anal scale). Most upper body scales have a small black dot. Side of body has a series of ill-defined, widely spaced blotches arranged in a line. Underside white, checkered with two lines of small black blotches.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 172,
+        "pdfPage": 190,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "bodyPatterns": {
+        "value": "Light brown back with four chocolate brown stripes (upper pair most distinct from the two Λ shaped head markings to tail-tip; outer pair beginning further back, partly broken up, ending at anal scale); most upper body scales with a small black dot; ill-defined widely spaced lateral blotches in a line; white underside checkered with two lines of small black blotches.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 172,
+        "pdfPage": 190,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "length": {
+        "hatchlingOrBirth": {
+          "value": "NOT DOCUMENTED",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 172,
+          "pdfPage": 190,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        },
+        "adult": {
+          "value": "NOT DOCUMENTED",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 172,
+          "pdfPage": 190,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        },
+        "maximum": {
+          "value": "Maximum >423mm (17in)",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 172,
+          "pdfPage": 190,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        }
+      },
+      "scalation": {
+        "value": "Scales in 17 : 15 : 15 rows, smooth. Ventrals 144; anal divided; subcaudals 33, paired. Loreal absent; preocular 1; postoculars 2; anterior temporal 1; supralabials 7 (3rd and 4th touching eye).",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 172,
+        "pdfPage": 190,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "habitat": {
+        "value": "Only known specimen was found under a piece of cement on a roadside parapet wall in Tiger Shola, a small patch of rain forest near Shembaganur, Palni Hills (Tamil Nadu), at an altitude of 1500m (4900ft).",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 172,
+        "pdfPage": 190,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "geographicalDistribution": {
+        "value": "Endemic to India. Only one snake has ever been found under a piece of cement on a roadside parapet wall – in Tiger Shola, a small patch of rain forest near Shembaganur, Palni Hills (Tamil Nadu), at an altitude of 1500m (4900ft) by a four year old boy.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 172,
+        "pdfPage": 190,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "activityAndBehaviour": {
+        "value": "Not known. (Only a single specimen had ever been found at time of publication, under a piece of cement on a roadside parapet wall in Tiger Shola, Palni Hills, Tamil Nadu, at 1500m altitude, discovered by a four year old boy.)",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 172,
+        "pdfPage": 190,
+        "uncertaintyFlag": true,
+        "reviewNote": "Book states Natural History/Behavior is 'Not known.'",
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "food": {
+        "value": "Like other kukris, this little snake probably eats insects and their larvae, small lizards and lizard/ snake eggs.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 172,
+        "pdfPage": 190,
+        "uncertaintyFlag": true,
+        "reviewNote": "Book explicitly qualifies diet as probable ('probably eats...').",
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "distinguishingCharacteristics": {
+        "value": "Smooth scales in 17 : 15 : 15 rows; light brown back with four chocolate brown stripes (upper pair from two Λ shaped head marks to tail-tip; outer pair shorter, partly broken, ending at anal scale); small black dot on most upper body scales; ill-defined widely spaced lateral blotches; white underside checkered with two lines of small black blotches; short sharply pointed tail; 144 ventrals; divided anal; 33 paired subcaudals; loreal absent; 1 preocular, 2 postoculars, 1 anterior temporal; 7 supralabials (3rd and 4th touching eye). Endemic to India (known from a single specimen from Tiger Shola, Palni Hills, Tamil Nadu, 1500m).",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 172,
+        "pdfPage": 190,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "lookAlikesMentionedInBook": {
+        "value": "Russell's Kukri Snake. Striped Coral Snake (brown form).",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 172,
+        "pdfPage": 190,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "generalResemblanceOrConfusion": {
+        "value": "NOT DOCUMENTED",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 172,
+        "pdfPage": 190,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "independentSourceNotes": [],
+      "uncertaintyFlags": [
+        "singleSpecimenOnly: Book states only one snake has ever been found (Tiger Shola, Palni Hills, Tamil Nadu, 1500m); Natural History/Behavior is 'Not known' and diet is inferred ('probably eats...')."
+      ],
+      "missingFieldsNotDocumented": [
+        "smith1943Name (described 1982)",
+        "lengthHatchlingOrBirth",
+        "lengthAdult",
+        "reproductionAndLifecycle",
+        "generalResemblanceOrConfusion",
+        "regionalNames",
+        "conservationStatusIUCNOrWPA (only 'Endemic to India' and 'RARE' printed)"
+      ]
+    },
+    {
+      "recordId": "FG-P2-SP-035",
+      "checklistNumber": 118,
+      "checklistReference": {
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 23,
+        "pdfPage": 41,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "accountReference": {
+        "bookTitle": "Snakes of India: The Field Guide",
+        "sourceAttachment": "Part2_181-200_e7b8dae1.pdf",
+        "printedPage": 174,
+        "pdfPage": 192,
+        "platePrintedPages": [
+          175,
+          177
+        ],
+        "platePdfPages": [
+          193,
+          195
+        ],
+        "additionalReferences": [
+          {
+            "note": "Account text continues on printed p. 176 / PDF p. 194 with Distribution (Form 1, Form 2, and D. p. andamanensis) and Look-alikes.",
+            "bookTitle": "Snakes of India: The Field Guide",
+            "printedPage": 176,
+            "pdfPage": 194,
+            "verificationStatus": "SOURCE_EXTRACTED"
+          },
+          {
+            "note": "Photo plate caption (Dendrelaphis pictus pictus): ADULT - Thailand (Photo credit: WOLFGANG WÜSTER)",
+            "bookTitle": "Snakes of India: The Field Guide",
+            "printedPage": 175,
+            "pdfPage": 193,
+            "verificationStatus": "SOURCE_EXTRACTED"
+          },
+          {
+            "note": "Photo plate caption (Dendrelaphis pictus andamanensis): ADULT - Kopen Heat, Great Nicobar Island, India (Photo credit: INDRANEIL DAS)",
+            "bookTitle": "Snakes of India: The Field Guide",
+            "printedPage": 177,
+            "pdfPage": 195,
+            "verificationStatus": "SOURCE_EXTRACTED"
+          }
+        ],
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "verificationStatus": "SOURCE_EXTRACTED",
+      "reviewStatus": {
+        "taxonomyReview": "PENDING",
+        "expertReview": "PENDING"
+      },
+      "safetyDisclaimer": "SOURCE_EXTRACTED book note only. Never judge whether a snake is safe or non-venomous from appearance alone; maintain a safe distance and consult a qualified local herpetologist or medical authority.",
+      "commonName": {
+        "value": "Painted Bronzeback Tree Snake",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 174,
+        "pdfPage": 192,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "scientificName": {
+        "value": "Dendrelaphis pictus",
+        "checklistNameWithAuthority": "Dendrelaphis pictus (Gmelin, 1789)",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 174,
+        "pdfPage": 192,
+        "uncertaintyFlag": true,
+        "reviewNote": "Book states: 'Two subspecies are currently recognized; however, it is likely that several species have been clumped together in this complex.' Also notes unresolved taxonomic status of D. p. andamanensis.",
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "smith1943Name": {
+        "value": "Ahaetulla ahaetulla",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 23,
+        "pdfPage": 41,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "family": {
+        "value": "Colubridae",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 23,
+        "pdfPage": 41,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "bookVenomAndRarityTag": {
+        "value": "NON VENOMOUS, COMMON",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 174,
+        "pdfPage": 192,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "appearanceAndColour": {
+        "value": "Long, slender, smooth-scaled. Head elongate, distinctly broader than neck; snout bluntly rounded. Large eye has round pupil. Tail very long, thin, wire-like. Belly scales and those under tail have outer edges sharply folded upward (keeled). Two subspecies are currently recognized: (i) Dendrelaphis pictus pictus: Bronze-brown back; side of body has broad cream or yellow stripe; black line present above, below or both above and below cream stripe; bold black streak on side of head (from snout tip, or behind eye) continues onto neck, breaking up into oblique lines; lip scales yellow or white; underside yellowish-white, pale greenish or bluish; another color form in literature (not seen by authors) has no cream or yellow stripe (or indistinct) and continuous black stripe replaced by black spots on scale edges. (ii) Dendrelaphis pictus andamanensis: Olive-bronze, greenish or reddish back; scales on mid-line of back and outer edges of belly scales black-edged; black stripe along side of head continues onto neck; underside greenish-yellow. Bright red tongue.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 174,
+        "pdfPage": 192,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "bodyPatterns": {
+        "value": "D. p. pictus: bronze-brown back, broad lateral cream/yellow stripe bordered above, below, or both by a black line, bold black head streak breaking into oblique lines on neck (plus literature-only unstriped form with black spots on scale edges). D. p. andamanensis: olive-bronze, greenish or reddish back with black-edged mid-dorsal scales and outer belly scale edges, plus black stripe along side of head continuing onto neck. When alarmed, expands neck and forebody to show blue spots at lower edge of each scale.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 174,
+        "pdfPage": 192,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "length": {
+        "hatchlingOrBirth": {
+          "value": "At hatching 200-300mm (8-12in)",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 174,
+          "pdfPage": 192,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        },
+        "adult": {
+          "value": "Adults 900-1200mm (35-47in)",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 174,
+          "pdfPage": 192,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        },
+        "maximum": {
+          "value": "Maximum 1430mm (56in)",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 174,
+          "pdfPage": 192,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        }
+      },
+      "scalation": {
+        "value": "Scalation/ Dentition: Scales in 15 : 15 : 11 or 9 oblique rows, smooth. Vertebral scales distinctly enlarged. Ventrals 167-200, with sharp, notched lateral keel; subcaudals 109-169, paired; anal divided or entire. Supralabials 9, rarely 8 (4th just touching; 5th and 6th touching eye); 1 pre-, 2 postoculars; temporals 1+2 or 2+2 (rarely 1+1). Maxillary teeth 23-28, posterior largest. (This can only be checked by carefully dissecting a dead specimen.)",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 174,
+        "pdfPage": 192,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "habitat": {
+        "value": "Arboreal; inhabits low bushes and trees. Found up to 1300m (4265ft).",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 174,
+        "pdfPage": 192,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "geographicalDistribution": {
+        "value": "Dendrelaphis pictus pictus: Form 1. India: from West Bengal to Arunachal Pradesh; records from Orissa need confirmation. Also Bangladesh, Myanmar, southern China, Laos, Thailand, Cambodia, Vietnam, Malaysia, the Philippines, and Indonesia. Records from Nepal need confirmation. Found up to 1300m (4265ft). Form 2. Southern India. Dendrelaphis pictus andamanensis: Endemic to India. Nicobar Islands. Reports from the Andamans need confirmation.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 176,
+        "pdfPage": 194,
+        "uncertaintyFlag": true,
+        "reviewNote": "Records from Orissa, Nepal, and the Andaman Islands explicitly flagged in book as needing confirmation.",
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "activityAndBehaviour": {
+        "value": "Diurnal. Arboreal; inhabits low bushes and trees. Extremely fast. Notched, sharply defined edges of belly scales help it climb. Can leap from branch to branch. Females lay 2-10 long, thin eggs that hatch in about 75 days. Breeds year round in some parts of range. If alarmed, expands neck and forebody to show blue spots at lower edge of each scale.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 174,
+        "pdfPage": 192,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "food": {
+        "value": "Feeds mostly on frogs and lizards. Occasionally eats small snakes and baby birds.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 174,
+        "pdfPage": 192,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "distinguishingCharacteristics": {
+        "value": "Long slender arboreal snake with smooth scales in 15 : 15 : 11 or 9 oblique rows and distinctly enlarged vertebral scales; elongate head distinctly broader than neck; large eye with round pupil; very long thin wire-like tail; sharply folded (keeled) notched ventral and subcaudal edges aiding climbing; bright red tongue (useful field character against Common Bronzeback Dendrelaphis tristis which has a dark blue tongue, though identification must be confirmed by examining maxillary teeth: 23-28, posterior largest, checkable only by carefully dissecting a dead specimen); ventrals 167-200; subcaudals 109-169 paired; anal divided or entire; supralabials 9 (rarely 8; 4th just touching, 5th and 6th touching eye); 1 preocular, 2 postoculars; temporals 1+2 or 2+2 (rarely 1+1). Expands neck/forebody when alarmed to show blue spots at lower edge of each scale. Account separately details two subspecies (FG-P2-SUBSP-003 and FG-P2-SUBSP-004).",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 174,
+        "pdfPage": 192,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "lookAlikesMentionedInBook": {
+        "value": "Painted Bronzeback Tree Snake: Other Bronzeback Tree Snakes. Sand Snakes. Andaman Painted Bronzeback Tree Snake: None.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 176,
+        "pdfPage": 194,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "generalResemblanceOrConfusion": {
+        "value": "The Painted Bronzeback has a bright red tongue (the similar looking Common Bronzeback Dendrelaphis tristis has a dark blue one. This is a useful field character to tell the two apart. However, identification must be confirmed by examining maxillary teeth).",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 174,
+        "pdfPage": 192,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "independentSourceNotes": [
+        {
+          "citedSource": "Literature reference (unseen by authors)",
+          "note": "Book notes another color form of Dendrelaphis pictus pictus '(referred to in literature; not seen by us)' with no cream or yellow stripe (or indistinct) and black spots on scale edges replacing the continuous black stripe.",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 174,
+          "pdfPage": 192,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        }
+      ],
+      "uncertaintyFlags": [
+        "speciesComplexTaxonomy: Book states 'Two subspecies are currently recognized; however, it is likely that several species have been clumped together in this complex.'",
+        "subspeciesTaxonomyUnresolved: Book notes D. p. andamanensis common name is misleading (found on Nicobar Islands; single Andaman record needs reconfirmation) and authorities disagree whether it is a race of Dendrelaphis formosa or an altogether new species.",
+        "distributionConfirmationNeeded: Records of D. p. pictus from Orissa and Nepal and reports of D. p. andamanensis from the Andamans need confirmation."
+      ],
+      "missingFieldsNotDocumented": [
+        "regionalNames",
+        "conservationStatusIUCNOrWPA (only 'COMMON' and Nicobar subspecies 'Endemic to India' printed)"
+      ]
+    },
+    {
+      "recordId": "FG-P2-SP-036",
+      "checklistNumber": 119,
+      "checklistReference": {
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 24,
+        "pdfPage": 42,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "accountReference": {
+        "bookTitle": "Snakes of India: The Field Guide",
+        "sourceAttachment": "Part2_181-200_e7b8dae1.pdf",
+        "printedPage": 178,
+        "pdfPage": 196,
+        "platePrintedPages": [
+          179,
+          180,
+          181
+        ],
+        "platePdfPages": [
+          197,
+          198,
+          199
+        ],
+        "additionalReferences": [
+          {
+            "note": "Photo plate caption: ADULT - South Andaman Island, India (Photo credit: RW)",
+            "bookTitle": "Snakes of India: The Field Guide",
+            "printedPage": 179,
+            "pdfPage": 197,
+            "verificationStatus": "SOURCE_EXTRACTED"
+          },
+          {
+            "note": "Photo plate caption: ADULT - North Wandoor, South Andaman Island, India (Photo credit: SAMEER GHODKE)",
+            "bookTitle": "Snakes of India: The Field Guide",
+            "printedPage": 180,
+            "pdfPage": 198,
+            "verificationStatus": "SOURCE_EXTRACTED"
+          },
+          {
+            "note": "Photo plate caption: ADULT - South Andaman Island, India (Photo credit: RW)",
+            "bookTitle": "Snakes of India: The Field Guide",
+            "printedPage": 181,
+            "pdfPage": 199,
+            "verificationStatus": "SOURCE_EXTRACTED"
+          }
+        ],
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "verificationStatus": "SOURCE_EXTRACTED",
+      "reviewStatus": {
+        "taxonomyReview": "PENDING",
+        "expertReview": "PENDING"
+      },
+      "safetyDisclaimer": "SOURCE_EXTRACTED book note only. Never judge whether a snake is safe or non-venomous from appearance alone; maintain a safe distance and consult a qualified local herpetologist or medical authority.",
+      "commonName": {
+        "value": "Green Bronzeback Tree Snake",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 178,
+        "pdfPage": 196,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "scientificName": {
+        "value": "Dendrelaphis cyanochloris",
+        "checklistNameWithAuthority": "Dendrelaphis cyanochloris (Wall, 1921)",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 178,
+        "pdfPage": 196,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "smith1943Name": {
+        "value": "Ahaetulla cyanochloris",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 24,
+        "pdfPage": 42,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "family": {
+        "value": "Colubridae",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 24,
+        "pdfPage": 42,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "bookVenomAndRarityTag": {
+        "value": "NON VENOMOUS, COMMON IN PARTS OF RANGE",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 178,
+        "pdfPage": 196,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "appearanceAndColour": {
+        "value": "Long, slender, slightly flattened body. Smooth-scaled. Head elongate, distinctly broader than neck. Large eye has round pupil. Snout bluntly rounded (broader and squarer than that of Painted Bronzeback Tree Snake). Tail very long, thin and wire-like. Belly scales and those under tail have sharp upward fold (keel). Olive green-yellow-bronze back has black-edged scales that form a fish-net pattern. Distinct black line from tip of snout (or eye) along side of head separates olive-green top of head from greenish-yellow lip scales. Lower body and belly scales yellow. One or two black lines may separate upper body color from that of underside; side of tail unlined. Tongue red tipped with black. Sometimes called Blue Bronzeback for the blue interscale color.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 178,
+        "pdfPage": 196,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "bodyPatterns": {
+        "value": "Olive green-yellow-bronze back with black-edged scales forming a fish-net pattern; distinct black head stripe from snout tip (or eye) separating olive-green crown from greenish-yellow lip scales; yellow lower body and belly; one or two optional black ventrolateral lines; side of tail unlined; light blue interscale skin revealed when forebody expands.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 178,
+        "pdfPage": 196,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "length": {
+        "hatchlingOrBirth": {
+          "value": "NOT DOCUMENTED",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 178,
+          "pdfPage": 196,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        },
+        "adult": {
+          "value": "NOT DOCUMENTED",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 178,
+          "pdfPage": 196,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        },
+        "maximum": {
+          "value": "Maximum 1330mm (52in)",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 178,
+          "pdfPage": 196,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        }
+      },
+      "scalation": {
+        "value": "Scalation/ Dentition: Scales in 15 : 15 : 11 or 9 oblique rows, smooth. Vertebral scales distinctly enlarged. Ventrals 186-211; anal divided; subcaudals 135-159, paired. Supralabials 9, rarely 8 or 10 (4 just touching; 5, 6 below eye); temporals 1+2 or 2+2. Maxillary teeth 21-24, posterior largest. (This can only be checked by carefully dissecting a dead specimen.)",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 178,
+        "pdfPage": 196,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "habitat": {
+        "value": "Arboreal; inhabits low bushes and trees, and even enters thatched houses while hunting.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 178,
+        "pdfPage": 196,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "geographicalDistribution": {
+        "value": "India: the Northeast from West Bengal (Darjeeling district) to Arunachal Pradesh; and the Andaman Islands. Also Myanmar, Thailand.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 178,
+        "pdfPage": 196,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "activityAndBehaviour": {
+        "value": "Diurnal. Arboreal; inhabits low bushes and trees; even enters thatched houses to hunt. Sharply defined edges of belly and tail scales are notched, and help it climb. Can leap from branch to branch. Lays 3-5 elongate eggs. If cornered, expands forebody to show light blue interscale skin, rears up, and may strike repeatedly.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 178,
+        "pdfPage": 196,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "food": {
+        "value": "Feeds on frogs, garden lizards, geckos, and small birds, even entering thatched houses to do so.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 178,
+        "pdfPage": 196,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "distinguishingCharacteristics": {
+        "value": "Long, slender, slightly flattened smooth-scaled body (15 : 15 : 11 or 9 oblique rows) with distinctly enlarged vertebrals; broader and squarer bluntly rounded snout than Painted Bronzeback Tree Snake; olive green-yellow-bronze back with black-edged scales forming a fish-net pattern; distinct black side-of-head line; yellow lower body/belly; side of tail unlined; red tongue tipped with black; light blue interscale skin exposed when cornered (sometimes called Blue Bronzeback); notched keeled ventral and subcaudal edges for climbing; ventrals 186-211; divided anal; paired subcaudals 135-159; supralabials 9 (rarely 8 or 10; 4 just touching, 5 & 6 below eye); temporals 1+2 or 2+2; maxillary teeth 21-24, posterior largest (checkable only by carefully dissecting a dead specimen).",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 178,
+        "pdfPage": 196,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "lookAlikesMentionedInBook": {
+        "value": "None.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 178,
+        "pdfPage": 196,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "generalResemblanceOrConfusion": {
+        "value": "Snout noted as broader and squarer than that of Painted Bronzeback Tree Snake; Look-alikes section states 'None.'",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 178,
+        "pdfPage": 196,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "independentSourceNotes": [],
+      "uncertaintyFlags": [
+        "alternateEnglishName: Book notes on p. 178 'Sometimes called Blue Bronzeback for the blue interscale color.'"
+      ],
+      "missingFieldsNotDocumented": [
+        "lengthHatchlingOrBirth",
+        "lengthAdult",
+        "regionalNames",
+        "conservationStatusIUCNOrWPA"
+      ]
+    },
+    {
+      "recordId": "FG-P2-SP-037",
+      "checklistNumber": 120,
+      "checklistReference": {
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 24,
+        "pdfPage": 42,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "accountReference": {
+        "bookTitle": "Snakes of India: The Field Guide",
+        "sourceAttachment": "Part2_181-200_e7b8dae1.pdf",
+        "printedPage": 182,
+        "pdfPage": 200,
+        "platePrintedPages": [],
+        "platePdfPages": [],
+        "additionalReferences": [],
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "verificationStatus": "SOURCE_EXTRACTED",
+      "reviewStatus": {
+        "taxonomyReview": "PENDING",
+        "expertReview": "PENDING"
+      },
+      "safetyDisclaimer": "SOURCE_EXTRACTED book note only. Never judge whether a snake is safe or non-venomous from appearance alone; maintain a safe distance and consult a qualified local herpetologist or medical authority.",
+      "commonName": {
+        "value": "Large-eyed Bronzeback Tree Snake",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 182,
+        "pdfPage": 200,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "scientificName": {
+        "value": "Dendrelaphis grandoculis",
+        "checklistNameWithAuthority": "Dendrelaphis grandoculis (Boulenger, 1890)",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 182,
+        "pdfPage": 200,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "smith1943Name": {
+        "value": "Ahaetulla grandoculis",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 24,
+        "pdfPage": 42,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "family": {
+        "value": "Colubridae",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 24,
+        "pdfPage": 42,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "bookVenomAndRarityTag": {
+        "value": "NON VENOMOUS, UNCOMMON",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 182,
+        "pdfPage": 200,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "appearanceAndColour": {
+        "value": "Long, slender, slightly flattened body. Smooth-scaled. Head distinctly broader than neck; snout bluntly rounded. Very large eye has round pupil. No black line behind eye. Tail very long, thin, wire-like. Belly scales (ventrals) and those under tail (subcaudals) have sharp upward fold (keel). Olive-brown back, sometimes with small, black, irregularly placed blotches. No dark stripe on side of body. Underside pale brown in front, darker behind, sometimes with small black spots on sides. Tail has 3 black lines – one on each side and one below.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 182,
+        "pdfPage": 200,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "bodyPatterns": {
+        "value": "Olive-brown back, sometimes with small black irregularly placed blotches; NO black line behind eye and NO dark stripe on side of body; pale brown anterior underside darkening posteriorly, sometimes with small black spots on sides; tail with 3 black lines (one on each side and one below).",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 182,
+        "pdfPage": 200,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "length": {
+        "hatchlingOrBirth": {
+          "value": "NOT DOCUMENTED",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 182,
+          "pdfPage": 200,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        },
+        "adult": {
+          "value": "NOT DOCUMENTED",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 182,
+          "pdfPage": 200,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        },
+        "maximum": {
+          "value": "Maximum 1280mm (50in)",
+          "bookTitle": "Snakes of India: The Field Guide",
+          "printedPage": 182,
+          "pdfPage": 200,
+          "verificationStatus": "SOURCE_EXTRACTED"
+        }
+      },
+      "scalation": {
+        "value": "Scalation/ Dentition: Scales in 15 : 15 : 11 or 9 oblique rows, smooth. Vertebral scales slightly enlarged. Ventrals 167-189; anal divided; subcaudals 117-124, paired. Supralabials 9 (4th just touching; 5th and 6th below eye); temporals 1+2 or 2+2. Maxillary teeth 31-33, posterior largest. (This can only be checked by carefully dissecting a dead specimen).",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 182,
+        "pdfPage": 200,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "habitat": {
+        "value": "Arboreal; inhabits low bushes and trees in wet forests in lower hills of the southern Western Ghats.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 182,
+        "pdfPage": 200,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "geographicalDistribution": {
+        "value": "Endemic to India. Wet forests in lower hills of the southern Western Ghats – Tamil Nadu (Nilgiri and Ashambu Hills, Kalakad-Mundanthurai) and Kerala (Silent Valley, Wynad).",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 182,
+        "pdfPage": 200,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "activityAndBehaviour": {
+        "value": "Diurnal. Arboreal; inhabits low bushes and trees. Notched, sharply defined edges of belly scales help it climb. Compared to other bronzebacks, this is a slower moving, calm snake, unlikely to bite when handled.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 182,
+        "pdfPage": 200,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "food": {
+        "value": "Feeds on frogs, garden lizards, and geckos. Occasionally eats small snakes and baby birds.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 182,
+        "pdfPage": 200,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "distinguishingCharacteristics": {
+        "value": "This is the only Indian bronzeback with NO black line behind the eye and WITHOUT a dark stripe on the sides of its body. Very large eye with round pupil; olive-brown back (sometimes with small black irregular blotches); tail with 3 black lines (one on each side and one below); smooth scales in 15 : 15 : 11 or 9 oblique rows; vertebral scales slightly enlarged; keeled notched ventrals 167-189; divided anal; paired subcaudals 117-124; 9 supralabials (4th just touching; 5th and 6th below eye); temporals 1+2 or 2+2; maxillary teeth 31-33, posterior largest (checkable only by carefully dissecting a dead specimen). Slower moving and calmer than other bronzebacks. Endemic to India (southern Western Ghats).",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 182,
+        "pdfPage": 200,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "lookAlikesMentionedInBook": {
+        "value": "Common Bronzeback Tree Snake. Juvenile Indian Rat Snake.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 182,
+        "pdfPage": 200,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "generalResemblanceOrConfusion": {
+        "value": "NOT DOCUMENTED",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 182,
+        "pdfPage": 200,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "independentSourceNotes": [],
+      "uncertaintyFlags": [
+        "outgoingBoundaryPhotoPlates: Primary text account is complete on printed p. 182 / PDF p. 200 (final page of Part2_181-200_e7b8dae1.pdf); accompanying photo plate(s) spill over onto printed p. 183+ / PDF p. 201+ in the next batch."
+      ],
+      "missingFieldsNotDocumented": [
+        "lengthHatchlingOrBirth",
+        "lengthAdult",
+        "reproductionAndLifecycle",
+        "generalResemblanceOrConfusion",
+        "regionalNames",
+        "conservationStatusIUCNOrWPA (only 'Endemic to India' and 'UNCOMMON' printed)",
+        "platePrintedPages (photo plates continue on printed p. 183+ / PDF p. 201+)"
+      ]
+    }
+  ],
+  "embeddedSubspeciesNotes": [
+    {
+      "noteId": "FG-P2-SUBSP-003",
+      "parentSpeciesRecordId": "FG-P2-SP-035",
+      "checklistNumber": 118,
+      "commonName": {
+        "value": "Painted Bronzeback Tree Snake (Checklist common name: Common Painted Bronzeback Tree Snake)",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 174,
+        "pdfPage": 192,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "scientificName": {
+        "value": "Dendrelaphis pictus pictus",
+        "checklistNameWithAuthority": "Dendrelaphis pictus pictus (Gmelin, 1789)",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 174,
+        "pdfPage": 192,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "smith1943Name": {
+        "value": "Ahaetulla a. ahaetulla",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 23,
+        "pdfPage": 41,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "family": {
+        "value": "Colubridae",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 23,
+        "pdfPage": 41,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "accountReference": {
+        "bookTitle": "Snakes of India: The Field Guide",
+        "sourceAttachment": "Part2_181-200_e7b8dae1.pdf",
+        "printedPage": 174,
+        "pdfPage": 192,
+        "note": "Separately identified subspecies (i) inside the Painted Bronzeback Tree Snake account (text pp. 174 & 176 / PDF pp. 192 & 194; dedicated photo plate p. 175 / PDF p. 193: ADULT - Thailand, credit WOLFGANG WÜSTER).",
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "distinguishingCharacteristics": {
+        "value": "Bronze-brown back; side of body has broad cream or yellow stripe; black line present above, below or both above and below cream stripe. Bold black streak on side of head (from snout tip, or behind eye) continues onto neck, where it breaks up into oblique lines. Lip scales yellow or white. Underside yellowish-white, pale greenish or bluish. Another color form of this subspecies (referred to in literature; not seen by authors) has no cream or yellow stripe (or it is indistinct) and the continuous black stripe is replaced by black spots on scale edges.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 174,
+        "pdfPage": 192,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "geographicalDistribution": {
+        "value": "Form 1. India: from West Bengal to Arunachal Pradesh; records from Orissa need confirmation. Also Bangladesh, Myanmar, southern China, Laos, Thailand, Cambodia, Vietnam, Malaysia, the Philippines, and Indonesia. Records from Nepal need confirmation. Found up to 1300m (4265ft). Form 2. Southern India.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 176,
+        "pdfPage": 194,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "verificationStatus": "SOURCE_EXTRACTED",
+      "reviewStatus": {
+        "taxonomyReview": "PENDING",
+        "expertReview": "PENDING"
+      },
+      "subspeciesNote": {
+        "value": "Look-alikes (p. 176): Other Bronzeback Tree Snakes; Sand Snakes. Dedicated photo plate p. 175 / PDF p. 193: ADULT - Thailand (Photo credit: WOLFGANG WÜSTER). Checklist p. 23 / PDF p. 41 lists Dendrelaphis pictus pictus (Gmelin, 1789), Smith 1943 name Ahaetulla a. ahaetulla, as 'Common Painted Bronzeback Tree Snake'.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 175,
+        "pdfPage": 193,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      }
+    },
+    {
+      "noteId": "FG-P2-SUBSP-004",
+      "parentSpeciesRecordId": "FG-P2-SP-035",
+      "checklistNumber": 118,
+      "commonName": {
+        "value": "Andaman Painted Bronzeback Tree Snake",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 174,
+        "pdfPage": 192,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "scientificName": {
+        "value": "Dendrelaphis pictus andamanensis",
+        "checklistNameWithAuthority": "Dendrelaphis pictus andamanensis (Anderson, 1871)",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 174,
+        "pdfPage": 192,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "smith1943Name": {
+        "value": "Ahaetulla a. andamanensis",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 23,
+        "pdfPage": 41,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "family": {
+        "value": "Colubridae",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 23,
+        "pdfPage": 41,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "accountReference": {
+        "bookTitle": "Snakes of India: The Field Guide",
+        "sourceAttachment": "Part2_181-200_e7b8dae1.pdf",
+        "printedPage": 174,
+        "pdfPage": 192,
+        "note": "Separately identified subspecies (ii) inside the Painted Bronzeback Tree Snake account (text pp. 174 & 176 / PDF pp. 192 & 194; dedicated photo plate p. 177 / PDF p. 195: ADULT - Kopen Heat, Great Nicobar Island, India, credit INDRANEIL DAS).",
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "distinguishingCharacteristics": {
+        "value": "Olive-bronze, greenish or reddish back; scales on mid-line of back and outer edges of belly scales black-edged; black stripe along side of head continues onto neck. Underside greenish-yellow. Taxonomic status unresolved: some authorities feel it may be a race of Dendrelaphis formosa rather than of Dendrelaphis pictus, while others suspect it may be an altogether new species.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 174,
+        "pdfPage": 192,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "geographicalDistribution": {
+        "value": "Endemic to India. Nicobar Islands. Reports from the Andamans need confirmation. (Book notes common name is misleading as this subspecies is found on the Nicobar Islands; the single record from the Andaman Islands needs to be reconfirmed.)",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 176,
+        "pdfPage": 194,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      },
+      "verificationStatus": "SOURCE_EXTRACTED",
+      "reviewStatus": {
+        "taxonomyReview": "PENDING",
+        "expertReview": "PENDING"
+      },
+      "subspeciesNote": {
+        "value": "Look-alikes (p. 176): None. Dedicated photo plate p. 177 / PDF p. 195: ADULT - Kopen Heat, Great Nicobar Island, India (Photo credit: INDRANEIL DAS). Checklist p. 23 / PDF p. 41 lists Dendrelaphis pictus andamanensis (Anderson, 1871), Smith 1943 name Ahaetulla a. andamanensis, as 'Andaman Painted Bronzeback Tree Snake'.",
+        "bookTitle": "Snakes of India: The Field Guide",
+        "printedPage": 177,
+        "pdfPage": 195,
+        "verificationStatus": "SOURCE_EXTRACTED"
+      }
+    }
+  ]
+}
