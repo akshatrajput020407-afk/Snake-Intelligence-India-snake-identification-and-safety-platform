@@ -12,7 +12,7 @@ coverage/
 research-archive/
 public/assets/aistudio/
 dist/assets/aistudio/
-data/
+/data/
 *.pdf
 *.zip
 *.tar
